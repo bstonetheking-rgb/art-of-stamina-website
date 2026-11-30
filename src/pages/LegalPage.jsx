@@ -1,16 +1,11 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowLeft, Shield, FileText, AlertTriangle, Download, ChevronRight } from 'lucide-react';
+import { ArrowLeft, AlertTriangle } from 'lucide-react';
 import { BRAND } from '../config';
-import { triggerContentLocker } from '../utils/locker';
 
-export default function LegalPage({ onOpenGuide }) {
+export default function LegalPage() {
   const location = useLocation();
   const path = location.pathname;
-
-  const handleLockerClick = (e) => {
-    triggerContentLocker(e);
-  };
 
   let title = "Legal Information";
   let content = null;
@@ -25,7 +20,7 @@ export default function LegalPage({ onOpenGuide }) {
         <h3 className="text-lg font-bold text-white font-serif">2. Information We Collect</h3>
         <p>We may receive standard non-personally identifiable technical data such as browser type, operating system, approximate region, and referring URL strictly to optimize layout responsiveness and server performance.</p>
         <h3 className="text-lg font-bold text-white font-serif">3. Third-Party Services</h3>
-        <p>Third-party content distribution and verification networks (including CPA distribution networks) may set anonymous cookies to verify offer completion before unlocking digital download links. We do not sell or trade any personal information.</p>
+        <p>We do not use third-party ad networks or content lockers, and we do not sell or trade any personal information. External links to recommended publications or partner storefronts are governed by their respective privacy policies.</p>
         <h3 className="text-lg font-bold text-white font-serif">4. Data Security</h3>
         <p>We deploy standard SSL encryption and industry-standard security practices to protect website visitors.</p>
       </div>

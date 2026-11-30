@@ -21,7 +21,7 @@ import {
 } from 'lucide-react';
 import FeaturedBookPromo from '../FeaturedBookPromo';
 
-export default function ArticleRefractory({ post, onLockerClick }) {
+export default function ArticleRefractory({ post }) {
   const [activeFaq, setActiveFaq] = useState(null);
   const [selectedFactor, setSelectedFactor] = useState('dopamine');
   const [isBreathingActive, setIsBreathingActive] = useState(false);

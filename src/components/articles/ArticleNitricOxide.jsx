@@ -19,7 +19,7 @@ import {
 } from 'lucide-react';
 import FeaturedBookPromo from '../FeaturedBookPromo';
 
-export default function ArticleNitricOxide({ post, onLockerClick }) {
+export default function ArticleNitricOxide({ post }) {
   const [activeFaq, setActiveFaq] = useState(null);
   const [activeMealTab, setActiveMealTab] = useState(0);
 

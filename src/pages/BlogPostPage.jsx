@@ -65,10 +65,6 @@ export default function BlogPostPage() {
     };
   }, [post]);
 
-  const handleLockerClick = () => {
-    // Articles now render direct links to FEATURED_BOOK.offerUrl via FeaturedBookPromo
-  };
-
   const handleShare = () => {
     if (navigator.clipboard) {
       navigator.clipboard.writeText(directCleanUrl);
@@ -457,33 +453,33 @@ export default function BlogPostPage() {
             ) : post.id === 'over-the-counter-erectile-dysfunction-treatments-guide' ? (
               <ArticleOtcEdTreatments post={post} />
             ) : post.id === 'early-warning-signs-erectile-dysfunction-natural-fixes' ? (
-              <ArticleEarlyWarningED post={post} onLockerClick={handleLockerClick} />
+              <ArticleEarlyWarningED post={post} />
             ) : post.id === 'cold-exposure-contrast-therapy-autonomic-conditioning-stamina' ? (
-              <ArticleThermalArchitecture post={post} onLockerClick={handleLockerClick} />
+              <ArticleThermalArchitecture post={post} />
             ) : post.id === 'pelvic-freedom-yoga-myofascial-release-stamina' ? (
-              <ArticlePelvicFreedom post={post} onLockerClick={handleLockerClick} />
+              <ArticlePelvicFreedom post={post} />
             ) : post.id === 'dopamine-fasting-neurological-desensitization-stamina' ? (
-              <ArticleDopamineReset post={post} onLockerClick={handleLockerClick} />
+              <ArticleDopamineReset post={post} />
             ) : post.id === 'pelvic-floor-synergy-functional-kinetic-chain-stamina' ? (
-              <ArticleBiomechanics post={post} onLockerClick={handleLockerClick} />
+              <ArticleBiomechanics post={post} />
             ) : post.id === 'the-longevity-protocol-age-proofing-sexual-stamina' ? (
-              <ArticleLongevity post={post} onLockerClick={handleLockerClick} />
+              <ArticleLongevity post={post} />
             ) : post.id === 'the-psychology-of-stamina-rewiring-brain-performance' || post.id === 'psychology-of-stamina-mental-control' ? (
-              <ArticlePsychology post={post} onLockerClick={handleLockerClick} />
+              <ArticlePsychology post={post} />
             ) : post.id === 'the-endocrine-architecture-testosterone-stamina-axis' ? (
-              <ArticleEndocrine post={post} onLockerClick={handleLockerClick} />
+              <ArticleEndocrine post={post} />
             ) : post.id === 'the-breath-of-stamina-arousal-control-breathwork' ? (
-              <ArticleBreathMastery post={post} onLockerClick={handleLockerClick} />
+              <ArticleBreathMastery post={post} />
             ) : post.id === 'elite-recovery-refractory-period-multi-round' ? (
-              <ArticleRefractory post={post} onLockerClick={handleLockerClick} />
+              <ArticleRefractory post={post} />
             ) : post.id === 'solo-laboratory-ejaculatory-reflex-control' ? (
-              <ArticleSoloLab post={post} onLockerClick={handleLockerClick} />
+              <ArticleSoloLab post={post} />
             ) : post.id === 'stamina-lifestyle-daily-habits' ? (
-              <ArticleLifestyle post={post} onLockerClick={handleLockerClick} />
+              <ArticleLifestyle post={post} />
             ) : post.id === 'nitric-oxide-blueprint-nutrition' ? (
-              <ArticleNitricOxide post={post} onLockerClick={handleLockerClick} />
+              <ArticleNitricOxide post={post} />
             ) : (
-              <ArticleStamina post={post} onLockerClick={handleLockerClick} />
+              <ArticleStamina post={post} />
             )}
 
             {/* AUTHOR BIO CARD */}

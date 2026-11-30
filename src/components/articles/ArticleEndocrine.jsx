@@ -29,7 +29,7 @@ import {
 } from 'lucide-react';
 import FeaturedBookPromo from '../FeaturedBookPromo';
 
-export default function ArticleEndocrine({ post, onLockerClick }) {
+export default function ArticleEndocrine({ post }) {
   const [activeFaq, setActiveFaq] = useState(null);
   
   // Interactive Endocrine Assessment State

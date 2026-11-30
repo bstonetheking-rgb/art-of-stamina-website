@@ -24,7 +24,7 @@ import {
 } from 'lucide-react';
 import FeaturedBookPromo from '../FeaturedBookPromo';
 
-export default function ArticlePelvicFreedom({ post, onLockerClick }) {
+export default function ArticlePelvicFreedom({ post }) {
   // Accordion FAQ state
   const [openFaq, setOpenFaq] = useState(null);
 

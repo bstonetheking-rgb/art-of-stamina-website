@@ -29,7 +29,7 @@ import {
 } from 'lucide-react';
 import FeaturedBookPromo from '../FeaturedBookPromo';
 
-export default function ArticlePsychology({ post, onLockerClick }) {
+export default function ArticlePsychology({ post }) {
   const [activeFaq, setActiveFaq] = useState(null);
   
   // Interactive Mental Reset Practice State

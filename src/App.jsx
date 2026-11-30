@@ -6,7 +6,6 @@ import BlogPostPage from './pages/BlogPostPage';
 import LegalPage from './pages/LegalPage';
 import LegalModals from './components/LegalModals';
 import ScrollToTop from './components/ScrollToTop';
-import { triggerContentLocker } from './utils/locker';
 
 // Automatically upgrade any legacy #/ links to clean / URLs
 function LegacyHashRedirect() {
@@ -64,14 +63,6 @@ class ErrorBoundary extends React.Component {
 export default function App() {
   const [activeLegalModal, setActiveLegalModal] = useState(null);
 
-  /**
-   * Direct Action CTA Handler:
-   * Always triggers the CPAGrip content locker on all "Get Free Book" download clicks.
-   */
-  const handleOpenGuide = (e) => {
-    triggerContentLocker(e);
-  };
-
   return (
     <ErrorBoundary>
       <BrowserRouter>
@@ -84,7 +75,6 @@ export default function App() {
             path="/" 
             element={
               <FunnelLanding 
-                onOpenGuide={handleOpenGuide} 
                 onOpenLegal={(modalKey) => setActiveLegalModal(modalKey)}
               />
             } 
@@ -93,35 +83,27 @@ export default function App() {
           {/* 2. Dedicated Blog Hub / Index Route (URL: /blog) */}
           <Route 
             path="/blog" 
-            element={
-              <BlogIndexPage 
-                onOpenGuide={handleOpenGuide}
-              />
-            } 
+            element={<BlogIndexPage />} 
           />
 
           {/* 3. Dedicated Individual Blog Post Routes (URL: /blog/nitric-oxide-blueprint-nutrition, etc.) */}
           <Route 
             path="/blog/:slug" 
-            element={
-              <BlogPostPage 
-                onOpenGuide={handleOpenGuide}
-              />
-            } 
+            element={<BlogPostPage />} 
           />
 
           {/* 4. Standalone Legal Routes (URL: /privacy-policy, etc.) */}
           <Route 
             path="/privacy-policy" 
-            element={<LegalPage onOpenGuide={handleOpenGuide} />} 
+            element={<LegalPage />} 
           />
           <Route 
             path="/terms-of-service" 
-            element={<LegalPage onOpenGuide={handleOpenGuide} />} 
+            element={<LegalPage />} 
           />
           <Route 
             path="/medical-disclaimer" 
-            element={<LegalPage onOpenGuide={handleOpenGuide} />} 
+            element={<LegalPage />} 
           />
 
           {/* 5. Fallback Route */}

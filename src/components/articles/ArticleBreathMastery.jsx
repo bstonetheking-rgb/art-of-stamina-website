@@ -28,7 +28,7 @@ import {
 } from 'lucide-react';
 import FeaturedBookPromo from '../FeaturedBookPromo';
 
-export default function ArticleBreathMastery({ post, onLockerClick }) {
+export default function ArticleBreathMastery({ post }) {
   const [activeFaq, setActiveFaq] = useState(null);
   const [activeTab, setActiveTab] = useState('360');
   

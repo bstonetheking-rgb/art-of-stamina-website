@@ -29,7 +29,7 @@ import {
 } from 'lucide-react';
 import FeaturedBookPromo from '../FeaturedBookPromo';
 
-export default function ArticleBiomechanics({ post, onLockerClick }) {
+export default function ArticleBiomechanics({ post }) {
   const [activeFaq, setActiveFaq] = useState(null);
   
   // Interactive Kinetic Chain Diagnostic State

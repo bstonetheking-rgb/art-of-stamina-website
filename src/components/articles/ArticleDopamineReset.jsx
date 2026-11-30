@@ -27,7 +27,7 @@ import {
 import FeaturedBookPromo from '../FeaturedBookPromo';
 import { FEATURED_BOOK } from '../../config';
 
-export default function ArticleDopamineReset({ post, onLockerClick }) {
+export default function ArticleDopamineReset({ post }) {
   // Accordion FAQ state
   const [openFaq, setOpenFaq] = useState(null);
 

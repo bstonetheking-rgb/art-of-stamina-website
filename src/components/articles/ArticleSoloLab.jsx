@@ -25,7 +25,7 @@ import {
 } from 'lucide-react';
 import FeaturedBookPromo from '../FeaturedBookPromo';
 
-export default function ArticleSoloLab({ post, onLockerClick }) {
+export default function ArticleSoloLab({ post }) {
   const [activeFaq, setActiveFaq] = useState(null);
   const [selectedLevel, setSelectedLevel] = useState(7);
   const [activeStep, setActiveStep] = useState(1);

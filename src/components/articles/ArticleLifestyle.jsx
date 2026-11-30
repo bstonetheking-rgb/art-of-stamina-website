@@ -23,7 +23,7 @@ import {
 } from 'lucide-react';
 import FeaturedBookPromo from '../FeaturedBookPromo';
 
-export default function ArticleLifestyle({ post, onLockerClick }) {
+export default function ArticleLifestyle({ post }) {
   const [activeScheduleItem, setActiveScheduleItem] = useState(0);
   const [activeHabitTab, setActiveHabitTab] = useState('beneficial');
 

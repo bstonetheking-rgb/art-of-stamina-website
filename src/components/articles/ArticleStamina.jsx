@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 import FeaturedBookPromo from '../FeaturedBookPromo';
 
-export default function ArticleStamina({ post, onLockerClick }) {
+export default function ArticleStamina({ post }) {
   const [activeFaq, setActiveFaq] = useState(null);
   const [selectedArousalLevel, setSelectedArousalLevel] = useState("7");
 

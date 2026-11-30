@@ -28,7 +28,7 @@ import {
 } from 'lucide-react';
 import FeaturedBookPromo from '../FeaturedBookPromo';
 
-export default function ArticleLongevity({ post, onLockerClick }) {
+export default function ArticleLongevity({ post }) {
   const [activeFaq, setActiveFaq] = useState(null);
   
   // Interactive Decade Explorer State

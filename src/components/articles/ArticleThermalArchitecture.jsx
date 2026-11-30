@@ -33,7 +33,7 @@ import {
 } from 'lucide-react';
 import FeaturedBookPromo from '../FeaturedBookPromo';
 
-export default function ArticleThermalArchitecture({ post, onLockerClick }) {
+export default function ArticleThermalArchitecture({ post }) {
   // Accordion FAQ state
   const [openFaq, setOpenFaq] = useState(null);
 

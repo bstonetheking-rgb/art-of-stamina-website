@@ -20,7 +20,7 @@ import {
   Utensils 
 } from 'lucide-react';
 import { BLOG_POSTS } from '../data/blogData';
-import { BRAND } from '../config';
+import { BRAND, FEATURED_BOOK } from '../config';
 import BookMockup from './BookMockup';
 import ArticleNitricOxide from './articles/ArticleNitricOxide';
 import ArticleStamina from './articles/ArticleStamina';
@@ -34,7 +34,6 @@ import ArticleLongevity from './articles/ArticleLongevity';
 import ArticleBiomechanics from './articles/ArticleBiomechanics';
 import ArticleDopamineReset from './articles/ArticleDopamineReset';
 import ArticlePelvicFreedom from './articles/ArticlePelvicFreedom';
-import { triggerContentLocker } from '../utils/locker';
 
 export default function BlogPage({ onBackToHome, onOpenGuide, onOpenLegal, initialArticleId }) {
   const [selectedArticleId, setSelectedArticleId] = useState(initialArticleId || BLOG_POSTS[0].id);
@@ -50,10 +49,6 @@ export default function BlogPage({ onBackToHome, onOpenGuide, onOpenLegal, initi
   const handleSelectArticle = (id) => {
     setSelectedArticleId(id);
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
-  const handleLockerClick = (e) => {
-    triggerContentLocker(e);
   };
 
   const handleShare = () => {
@@ -98,11 +93,12 @@ export default function BlogPage({ onBackToHome, onOpenGuide, onOpenLegal, initi
           </div>
 
           <a
-            href="javascript:void(0);"
-            onClick={handleLockerClick}
-            className="inline-flex items-center gap-1 text-[#dfc58b] hover:underline font-bold uppercase tracking-wider"
+            href={FEATURED_BOOK.offerUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 text-[#dfc58b] hover:underline font-bold uppercase tracking-wider no-underline"
           >
-            <span>GET FREE BOOK</span>
+            <span>GET {FEATURED_BOOK.title.toUpperCase()}</span>
             <ChevronRight className="w-3 h-3 text-[#c5a059]" />
           </a>
         </div>
@@ -136,12 +132,13 @@ export default function BlogPage({ onBackToHome, onOpenGuide, onOpenLegal, initi
             </button>
 
             <a
-              href="javascript:void(0);"
-              onClick={handleLockerClick}
-              className="py-2 px-4 rounded-lg bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] text-[#0b0c10] font-extrabold text-xs tracking-wider uppercase shadow-md hover:brightness-110 active:scale-95 transition-all flex items-center gap-1.5 cursor-pointer"
+              href={FEATURED_BOOK.offerUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="py-2 px-4 rounded-lg bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] text-[#0b0c10] font-extrabold text-xs tracking-wider uppercase shadow-md hover:brightness-110 active:scale-95 transition-all flex items-center gap-1.5 cursor-pointer no-underline"
             >
               <Download className="w-3.5 h-3.5" />
-              <span>CLAIM FREE GUIDE</span>
+              <span>GET {FEATURED_BOOK.title.toUpperCase()}</span>
             </a>
           </div>
         </div>
@@ -323,17 +320,23 @@ export default function BlogPage({ onBackToHome, onOpenGuide, onOpenLegal, initi
                   Complete biological protocols, audio pacing tracks, and pelvic floor routines.
                 </p>
                 
-                <div className="py-2 flex justify-center cursor-pointer" onClick={handleLockerClick}>
+                <a
+                  href={FEATURED_BOOK.offerUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="py-2 flex justify-center cursor-pointer"
+                >
                   <BookMockup size="compact" />
-                </div>
+                </a>
 
                 <a
-                  href="javascript:void(0);"
-                  onClick={handleLockerClick}
-                  className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] text-[#0b0c10] font-bold text-xs tracking-wider uppercase hover:brightness-110 active:scale-95 transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer"
+                  href={FEATURED_BOOK.offerUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] text-[#0b0c10] font-bold text-xs tracking-wider uppercase hover:brightness-110 active:scale-95 transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer no-underline"
                 >
                   <Download className="w-3.5 h-3.5" />
-                  <span>DOWNLOAD FREE NOW</span>
+                  <span>GET {FEATURED_BOOK.title.toUpperCase()}</span>
                 </a>
               </div>
 
@@ -343,29 +346,29 @@ export default function BlogPage({ onBackToHome, onOpenGuide, onOpenLegal, initi
           {/* MAIN ARTICLE BODY (RIGHT 8 COLS) */}
           <article className="lg:col-span-8">
             {selectedArticleId === 'pelvic-freedom-yoga-myofascial-release-stamina' ? (
-              <ArticlePelvicFreedom post={currentArticle} onLockerClick={handleLockerClick} />
+              <ArticlePelvicFreedom post={currentArticle} />
             ) : selectedArticleId === 'dopamine-fasting-neurological-desensitization-stamina' ? (
-              <ArticleDopamineReset post={currentArticle} onLockerClick={handleLockerClick} />
+              <ArticleDopamineReset post={currentArticle} />
             ) : selectedArticleId === 'pelvic-floor-synergy-functional-kinetic-chain-stamina' ? (
-              <ArticleBiomechanics post={currentArticle} onLockerClick={handleLockerClick} />
+              <ArticleBiomechanics post={currentArticle} />
             ) : selectedArticleId === 'the-longevity-protocol-age-proofing-sexual-stamina' ? (
-              <ArticleLongevity post={currentArticle} onLockerClick={handleLockerClick} />
+              <ArticleLongevity post={currentArticle} />
             ) : selectedArticleId === 'the-psychology-of-stamina-rewiring-brain-performance' || selectedArticleId === 'psychology-of-stamina-mental-control' ? (
-              <ArticlePsychology post={currentArticle} onLockerClick={handleLockerClick} />
+              <ArticlePsychology post={currentArticle} />
             ) : selectedArticleId === 'the-endocrine-architecture-testosterone-stamina-axis' ? (
-              <ArticleEndocrine post={currentArticle} onLockerClick={handleLockerClick} />
+              <ArticleEndocrine post={currentArticle} />
             ) : selectedArticleId === 'the-breath-of-stamina-arousal-control-breathwork' ? (
-              <ArticleBreathMastery post={currentArticle} onLockerClick={handleLockerClick} />
+              <ArticleBreathMastery post={currentArticle} />
             ) : selectedArticleId === 'elite-recovery-refractory-period-multi-round' ? (
-              <ArticleRefractory post={currentArticle} onLockerClick={handleLockerClick} />
+              <ArticleRefractory post={currentArticle} />
             ) : selectedArticleId === 'solo-laboratory-ejaculatory-reflex-control' ? (
-              <ArticleSoloLab post={currentArticle} onLockerClick={handleLockerClick} />
+              <ArticleSoloLab post={currentArticle} />
             ) : selectedArticleId === 'stamina-lifestyle-daily-habits' ? (
-              <ArticleLifestyle post={currentArticle} onLockerClick={handleLockerClick} />
+              <ArticleLifestyle post={currentArticle} />
             ) : selectedArticleId === 'nitric-oxide-blueprint-nutrition' ? (
-              <ArticleNitricOxide post={currentArticle} onLockerClick={handleLockerClick} />
+              <ArticleNitricOxide post={currentArticle} />
             ) : (
-              <ArticleStamina post={currentArticle} onLockerClick={handleLockerClick} />
+              <ArticleStamina post={currentArticle} />
             )}
 
             {/* Cross-Article Switcher Card at bottom */}
@@ -489,9 +492,9 @@ export default function BlogPage({ onBackToHome, onOpenGuide, onOpenLegal, initi
             <button onClick={onBackToHome} className="hover:text-[#dfc58b] transition-colors cursor-pointer">
               Home
             </button>
-            <button onClick={handleLockerClick} className="text-[#dfc58b] hover:underline font-bold cursor-pointer">
-              Get Free Book
-            </button>
+            <a href={FEATURED_BOOK.offerUrl} target="_blank" rel="noopener noreferrer" className="text-[#dfc58b] hover:underline font-bold no-underline cursor-pointer">
+              Get {FEATURED_BOOK.title}
+            </a>
           </div>
         </div>
       </footer>
