@@ -38,6 +38,8 @@ import ArticleThermalArchitecture from '../components/articles/ArticleThermalArc
 import ArticleEarlyWarningED from '../components/articles/ArticleEarlyWarningED';
 import ArticleOtcEdTreatments from '../components/articles/ArticleOtcEdTreatments';
 import ArticleNaturalSupplementsED from '../components/articles/ArticleNaturalSupplementsED';
+import ArticleEdMedication from '../components/articles/ArticleEdMedication';
+import ArticleEdTests from '../components/articles/ArticleEdTests';
 import FeaturedBookPromo from '../components/FeaturedBookPromo';
 
 export default function BlogPostPage() {
@@ -446,7 +448,11 @@ export default function BlogPostPage() {
           <article className="lg:col-span-8 space-y-12">
             
             {/* Conditional Rendering of Specific Full Article */}
-            {post.id === 'best-natural-supplements-erectile-dysfunction-guide' ? (
+            {post.id === 'complete-guide-erectile-dysfunction-tests-home-lab-root-cause' ? (
+              <ArticleEdTests post={post} />
+            ) : post.id === 'erectile-dysfunction-medication-how-it-works-types-risks-wean-off' ? (
+              <ArticleEdMedication post={post} />
+            ) : post.id === 'best-natural-supplements-erectile-dysfunction-guide' ? (
               <ArticleNaturalSupplementsED post={post} />
             ) : post.id === 'over-the-counter-erectile-dysfunction-treatments-guide' ? (
               <ArticleOtcEdTreatments post={post} />

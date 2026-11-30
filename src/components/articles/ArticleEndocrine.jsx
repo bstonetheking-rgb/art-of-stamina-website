@@ -653,6 +653,52 @@ export default function ArticleEndocrine({ post, onLockerClick }) {
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
+
+        {/* COMPANION INTERLINK: ED MEDICATION & TRT */}
+        <div className="my-6 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Pill className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>PDE5 Drugs &amp; Clinical Treatments</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              Erectile Dysfunction Medication: Viagra, Cialis, TRT Limits &amp; Weaning Off Safely
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Compare PDE5 inhibitors, penile injections, TRT fertility considerations, and safe exit planning.
+            </div>
+          </div>
+          <Link
+            to="/blog/erectile-dysfunction-medication-how-it-works-types-risks-wean-off"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read ED Medication Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        {/* COMPANION INTERLINK: ED TESTS & LAB PANELS */}
+        <div className="my-6 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Blood Panels &amp; Diagnostics</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Complete Guide to Erectile Dysfunction Tests: Hormone, Glucose &amp; IIEF-5 Screening
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              See how morning testosterone, SHBG, thyroid TSH, prolactin, HbA1c, and lipids fit into a medical evaluation.
+            </div>
+          </div>
+          <Link
+            to="/blog/complete-guide-erectile-dysfunction-tests-home-lab-root-cause"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read ED Tests Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
       </section>
 
       {/* CHAPTER 7 */}

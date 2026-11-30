@@ -100,7 +100,91 @@ import threePathwaysImg from '../assets/images/three_erection_pathways_visual_17
 import mineralsWholeFoodsImg from '../assets/images/minerals_vitamins_wholefoods_1796049752782.jpg';
 import ashwagandhaCalmImg from '../assets/images/ashwagandha_stress_calm_1796049753498.jpg';
 
+// Asset paths for Erectile Dysfunction Medication article
+import edMedHeroImg from '../assets/images/ed_medication_hero_1796050994906.jpg';
+import edMedPathwayImg from '../assets/images/ed_pde5_vascular_pathway_1796050994836.jpg';
+import edMedSafetyImg from '../assets/images/ed_medication_safety_check_1796050996010.jpg';
+import edMedExitImg from '../assets/images/ed_exit_strategy_habits_1796050997079.jpg';
+
+// Asset paths for Erectile Dysfunction Tests article
+import edTestsHeroImg from '../assets/images/ed_tests_hero_1796054979008.jpg';
+import edTestsNptImg from '../assets/images/ed_tests_npt_sleep_1796054980365.jpg';
+import edTestsBloodImg from '../assets/images/ed_tests_blood_panel_1796054980752.jpg';
+import edTestsDopplerImg from '../assets/images/ed_tests_doppler_clinical_1796054980990.jpg';
+
 export const BLOG_POSTS = [
+  {
+    id: "complete-guide-erectile-dysfunction-tests-home-lab-root-cause",
+    slug: "complete-guide-erectile-dysfunction-tests-home-lab-root-cause",
+    title: "The Complete Guide to Erectile Dysfunction Tests: At-Home Checks, Clinical Lab Tests, and How to Pinpoint Your Root Cause",
+    fullTitle: "The Complete Guide to Erectile Dysfunction Tests: At-Home Checks, Clinical Lab Tests, and How to Pinpoint Your Root Cause",
+    subtitle: "How to distinguish physical vs. psychological patterns with the 7-day morning wood check, interactive IIEF-5 (SHIM) screening score, essential hormone/metabolic blood tests, and penile Doppler diagnostics.",
+    publishedDate: "November 2026",
+    readTime: "16 min read",
+    category: "Vascular & Clinical Health",
+    targetKeywords: "erectile dysfunction test, ED test at home, self test for erectile dysfunction, clinical ED tests, how to test for ED, morning wood test, IIEF-5 questionnaire, blood tests for erectile dysfunction",
+    author: {
+      name: "Art of Stamina Clinical Health Lab",
+      role: "Diagnostics, Endocrinology & Vascular Screening",
+      avatar: "DIAG"
+    },
+    heroImage: edTestsHeroImg,
+    heroImageAlt: "Clinical erectile dysfunction diagnostic vials, stethoscope, and laboratory screening notebook",
+    images: {
+      hero: edTestsHeroImg,
+      nptSleep: edTestsNptImg,
+      bloodPanel: edTestsBloodImg,
+      dopplerVisual: edTestsDopplerImg,
+    },
+    toc: [
+      { id: "test-intro", title: "Introduction: The Fear of Not Knowing" },
+      { id: "test-ch1", title: "1. Is It Physical or Psychological?" },
+      { id: "test-ch2", title: "2. Three Simple At-Home Checks" },
+      { id: "test-ch3", title: "3. Interactive IIEF-5 (SHIM) Self-Assessment" },
+      { id: "test-ch4", title: "4. Essential Blood Tests for ED" },
+      { id: "test-ch5", title: "5. Advanced Urology & Doppler Tests" },
+      { id: "test-ch6", title: "6. Pelvic Floor Contribution" },
+      { id: "test-ch7", title: "7. Your Post-Test Action Roadmap" },
+      { id: "test-faq", title: "8. Frequently Asked Questions" },
+      { id: "test-conclusion", title: "Conclusion: Diagnosis to Understanding" },
+    ],
+  },
+  {
+    id: "erectile-dysfunction-medication-how-it-works-types-risks-wean-off",
+    slug: "erectile-dysfunction-medication-how-it-works-types-risks-wean-off",
+    title: "Erectile Dysfunction Medication: How It Works, The Major Types, Hidden Risks, and How to Wean Off Safely",
+    fullTitle: "Erectile Dysfunction Medication: How It Works, The Major Types, Hidden Risks, and How to Wean Off Safely",
+    subtitle: "Compare Viagra (Sildenafil), Cialis (Tadalafil daily vs. on-demand), Levitra, and Stendra—plus nitrate safety warnings, psychological reliance, why pills stop working, and a physician-guided exit strategy.",
+    publishedDate: "November 2026",
+    readTime: "16 min read",
+    category: "Vascular & Clinical Health",
+    targetKeywords: "erectile dysfunction medication, ED pills, Viagra vs Cialis, how ED medication works, side effects of ED pills, best medication for erectile dysfunction, daily Cialis vs on demand, how to get off ED medication",
+    author: {
+      name: "Art of Stamina Clinical Health Lab",
+      role: "Vascular Pharmacology & Clinical Safety",
+      avatar: "MED"
+    },
+    heroImage: edMedHeroImg,
+    heroImageAlt: "Prescription erectile dysfunction medication research, amber vials, and clinical care instruments",
+    images: {
+      hero: edMedHeroImg,
+      pathway: edMedPathwayImg,
+      safetyCheck: edMedSafetyImg,
+      exitHabits: edMedExitImg,
+    },
+    toc: [
+      { id: "med-intro", title: "Introduction: The Pill That Changed the World" },
+      { id: "med-ch1", title: "1. Simple Science — How ED Medications Work" },
+      { id: "med-ch2", title: "2. Viagra, Cialis, Levitra & Stendra Compared" },
+      { id: "med-ch3", title: "3. Side Effects & Nitrate Safety Risks" },
+      { id: "med-ch4", title: "4. The Mental Trap — Psychological Dependence" },
+      { id: "med-ch5", title: "5. Why ED Medications Sometimes Stop Working" },
+      { id: "med-ch6", title: "6. Other Prescription Treatments (Injections, TRT)" },
+      { id: "med-ch7", title: "7. The Exit Strategy — Weaning Off Safely" },
+      { id: "med-faq", title: "8. Frequently Asked Questions" },
+      { id: "med-conclusion", title: "Conclusion: Take Control of Your Health" },
+    ],
+  },
   {
     id: "best-natural-supplements-erectile-dysfunction-guide",
     slug: "best-natural-supplements-erectile-dysfunction-guide",

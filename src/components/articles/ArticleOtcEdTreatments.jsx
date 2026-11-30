@@ -257,6 +257,29 @@ export default function ArticleOtcEdTreatments({ post }) {
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
+
+        {/* INTERLINK TO PRESCRIPTION ED MEDICATION GUIDE */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Pill className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Prescription PDE5 Comparison</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              Erectile Dysfunction Medication: Viagra, Cialis, Side Effects &amp; Safe Exit Strategy
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Understand how prescribed PDE5 inhibitors compare—and how to avoid psychological reliance or nitrate hazards.
+            </div>
+          </div>
+          <Link
+            to="/blog/erectile-dysfunction-medication-how-it-works-types-risks-wean-off"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read ED Medication Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
       </section>
 
       {/* CHAPTER 2: TOPICAL OTC TREATMENTS (EROXON) */}
@@ -877,6 +900,29 @@ export default function ArticleOtcEdTreatments({ post }) {
           <span>
             <strong>Urgent Red Flag:</strong> Seek immediate medical attention for chest pain, fainting, or severe symptoms during sexual activity, or for an erection lasting four hours or longer.
           </span>
+        </div>
+
+        {/* INTERLINK: ERECTILE DYSFUNCTION TESTS GUIDE */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Stethoscope className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>At-Home &amp; Lab Evaluation</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Complete Guide to Erectile Dysfunction Tests: IIEF-5, Morning Wood &amp; Blood Labs
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Score your baseline on the 5-item IIEF-5 scale and see which blood tests doctors actually check.
+            </div>
+          </div>
+          <Link
+            to="/blog/complete-guide-erectile-dysfunction-tests-home-lab-root-cause"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read ED Tests Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
         </div>
       </section>
 

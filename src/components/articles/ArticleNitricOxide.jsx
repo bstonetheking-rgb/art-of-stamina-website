@@ -577,6 +577,29 @@ export default function ArticleNitricOxide({ post, onLockerClick }) {
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
+
+        {/* COMPANION INTERLINK: ED MEDICATION */}
+        <div className="my-6 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>PDE5 &amp; Nitric Oxide Synergy</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              Erectile Dysfunction Medication: How Viagra &amp; Cialis Work &amp; Safe Exit Strategy
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              See how PDE5 inhibitors preserve cyclic GMP downstream of nitric oxide—and why nitrate mixing is dangerous.
+            </div>
+          </div>
+          <Link
+            to="/blog/erectile-dysfunction-medication-how-it-works-types-risks-wean-off"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read ED Medication Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
       </section>
 
       {/* CHAPTER 10: FAQS */}
