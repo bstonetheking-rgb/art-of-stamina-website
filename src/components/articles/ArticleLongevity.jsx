@@ -26,7 +26,7 @@ import {
   ArrowUpRight,
   BookOpen
 } from 'lucide-react';
-import BookMockup from '../BookMockup';
+import FeaturedBookPromo from '../FeaturedBookPromo';
 
 export default function ArticleLongevity({ post, onLockerClick }) {
   const [activeFaq, setActiveFaq] = useState(null);
@@ -790,32 +790,13 @@ export default function ArticleLongevity({ post, onLockerClick }) {
         </p>
 
         {/* READY TO BUILD STAMINA SYSTEM CTA BOX */}
-        <div className="my-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#1b1e2c] via-[#12141f] to-[#1a1c2b] border-2 border-[#c5a059] shadow-2xl space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#c5a059]/20 text-[#dfc58b] text-xs font-bold uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
-            <span>The Complete Curriculum</span>
-          </div>
-          <h3 className="font-serif font-bold text-2xl text-[#fbf9f4]">
-            Turn Longevity Knowledge Into a Lifetime Lifestyle
-          </h3>
-          <p className="text-sm text-[#cbc7be] leading-relaxed">
-            You have now explored the core pillars of the <strong>Art of Stamina</strong>: body awareness, diaphragmatic breathing, psychological rewiring, endocrine balance, and lifelong vascular longevity.
-          </p>
-          <p className="text-sm text-[#cbc7be] leading-relaxed">
-            The complete <strong>Art of Stamina Mastery eBook</strong> brings all these systems together into a structured, step-by-step 8-week progressive roadmap designed for men of all ages.
-          </p>
-          
-          <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
-            <a
-              href="javascript:void(0);"
-              onClick={onLockerClick}
-              className="w-full sm:w-auto text-center py-3.5 px-8 rounded-xl bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] text-[#0b0c10] font-extrabold text-xs tracking-wider uppercase shadow-xl hover:brightness-110 active:scale-95 transition-all no-underline cursor-pointer"
-            >
-              DOWNLOAD FREE EBOOK (PDF)
-            </a>
-            <span className="text-xs text-[#8e909a]">Includes complete 68-page PDF, worksheets &amp; routines</span>
-          </div>
-        </div>
+        <FeaturedBookPromo
+          variant="compact"
+          kicker="FEATURED BOOK · BY MICHAEL MANNING"
+          headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+          description="Support lifelong vascular vitality and erectile firmness naturally. Discover Michael Manning's complete natural approach in E.D. Elixir."
+          ctaLabel="GET E.D. ELIXIR NOW"
+        />
 
         {/* MEDICAL DISCLAIMER */}
         <div className="p-4 rounded-xl bg-[#0e1017] border border-white/5 text-[11px] text-[#6b6d76] leading-relaxed">

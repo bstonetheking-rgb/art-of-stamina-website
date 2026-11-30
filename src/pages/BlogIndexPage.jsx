@@ -22,11 +22,10 @@ import {
   ExternalLink
 } from 'lucide-react';
 import { BLOG_POSTS } from '../data/blogData';
-import { BRAND } from '../config';
-import BookMockup from '../components/BookMockup';
-import { triggerContentLocker } from '../utils/locker';
+import { BRAND, FEATURED_BOOK } from '../config';
+import FeaturedBookPromo from '../components/FeaturedBookPromo';
 
-export default function BlogIndexPage({ onOpenGuide }) {
+export default function BlogIndexPage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [copiedSlug, setCopiedSlug] = useState(null);
@@ -41,10 +40,6 @@ export default function BlogIndexPage({ onOpenGuide }) {
       post.targetKeywords.toLowerCase().includes(searchQuery.toLowerCase());
     return matchesCategory && matchesSearch;
   });
-
-  const handleLockerClick = (e) => {
-    triggerContentLocker(e);
-  };
 
   const handleCopyLink = (slug) => {
     if (typeof window !== 'undefined' && navigator.clipboard) {
@@ -75,11 +70,12 @@ export default function BlogIndexPage({ onOpenGuide }) {
           </div>
 
           <a
-            href="javascript:void(0);"
-            onClick={handleLockerClick}
+            href={FEATURED_BOOK.offerUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-1 text-[#dfc58b] hover:underline font-bold uppercase tracking-wider no-underline"
           >
-            <span>GET FREE BOOK</span>
+            <span>GET E.D. ELIXIR</span>
             <ChevronRight className="w-3 h-3 text-[#c5a059]" />
           </a>
         </div>
@@ -105,7 +101,7 @@ export default function BlogIndexPage({ onOpenGuide }) {
               to="/" 
               className="text-xs text-[#b8b5ab] hover:text-[#dfc58b] font-medium transition-colors hidden sm:block no-underline"
             >
-              Main Book
+              Featured Book
             </Link>
             <Link 
               to="/blog" 
@@ -114,12 +110,13 @@ export default function BlogIndexPage({ onOpenGuide }) {
               All Guides
             </Link>
             <a
-              href="javascript:void(0);"
-              onClick={handleLockerClick}
+              href={FEATURED_BOOK.offerUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="py-2 px-4 rounded-lg bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] text-[#0b0c10] font-extrabold text-xs tracking-wider uppercase shadow-md hover:brightness-110 active:scale-95 transition-all flex items-center gap-1.5 no-underline cursor-pointer"
             >
-              <Download className="w-3.5 h-3.5" />
-              <span>CLAIM FREE BOOK</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+              <span>GET E.D. ELIXIR</span>
             </a>
           </div>
         </div>
@@ -323,36 +320,13 @@ export default function BlogIndexPage({ onOpenGuide }) {
         </div>
 
         {/* BOTTOM GLOBAL BOOK CTA */}
-        <div className="mt-16 p-8 sm:p-12 rounded-3xl bg-gradient-to-b from-[#181a28] via-[#141622] to-[#0e1018] border border-[#c5a059]/50 shadow-2xl text-center relative overflow-hidden">
-          <div className="max-w-2xl mx-auto space-y-6 relative z-10">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1f2334] border border-[#c5a059]/50 text-[#dfc58b] text-xs font-semibold tracking-wider uppercase">
-              <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
-              <span>THE COMPLETE STAMINA MASTERCLASS</span>
-            </div>
-
-            <h3 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-[#fbf9f4] leading-tight">
-              Looking for the Complete Physical &amp; Neurological Protocol?
-            </h3>
-
-            <p className="text-sm sm:text-base text-[#cbc7be] font-light leading-relaxed">
-              These authority articles provide foundational education. For the full 68-page practical training guide with audio pacing drills and progressive pelvic routines, get <strong>"The Art of Stamina"</strong> now for free.
-            </p>
-
-            <div className="my-6 flex justify-center cursor-pointer" onClick={handleLockerClick}>
-              <BookMockup size="normal" />
-            </div>
-
-            <div className="max-w-md mx-auto space-y-3">
-              <a
-                href="javascript:void(0);"
-                onClick={handleLockerClick}
-                className="w-full py-4 px-6 rounded-xl text-base font-extrabold tracking-wider uppercase text-[#0b0c10] bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] hover:brightness-110 active:scale-[0.99] transition-all shadow-[0_8px_30px_rgba(197,160,89,0.35)] flex items-center justify-center gap-3 cursor-pointer no-underline"
-              >
-                <span>DOWNLOAD FREE 68-PAGE BOOK</span>
-              </a>
-            </div>
-          </div>
-        </div>
+        <FeaturedBookPromo
+          variant="full"
+          kicker="FEATURED BOOK BY MICHAEL MANNING"
+          headline={`${FEATURED_BOOK.title}: ${FEATURED_BOOK.subtitle}`}
+          description={`These research articles provide foundational education. To explore ${FEATURED_BOOK.author}'s complete natural system for stronger blood flow, dependable firmness, and lasting bedroom confidence, access ${FEATURED_BOOK.title} below.`}
+          ctaLabel="GET E.D. ELIXIR NOW"
+        />
       </main>
 
       {/* 5. FOOTER */}
@@ -382,9 +356,9 @@ export default function BlogIndexPage({ onOpenGuide }) {
                 </li>
               ))}
               <li>
-                <Link to="/" className="hover:text-[#dfc58b] transition-colors no-underline block">
-                  Main Book Download (Home)
-                </Link>
+                <a href={FEATURED_BOOK.offerUrl} target="_blank" rel="noopener noreferrer" className="hover:text-[#dfc58b] transition-colors no-underline block font-semibold text-[#dfc58b]">
+                  {FEATURED_BOOK.title} by {FEATURED_BOOK.author}
+                </a>
               </li>
             </ul>
           </div>
@@ -421,8 +395,8 @@ export default function BlogIndexPage({ onOpenGuide }) {
             <Link to="/blog" className="hover:text-[#dfc58b] transition-colors no-underline">
               Blog Hub
             </Link>
-            <a href="javascript:void(0);" onClick={handleLockerClick} className="text-[#dfc58b] hover:underline font-bold no-underline cursor-pointer">
-              Get Free Book
+            <a href={FEATURED_BOOK.offerUrl} target="_blank" rel="noopener noreferrer" className="text-[#dfc58b] hover:underline font-bold no-underline cursor-pointer">
+              Get {FEATURED_BOOK.title}
             </a>
           </div>
         </div>

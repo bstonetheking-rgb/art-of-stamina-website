@@ -17,7 +17,7 @@ import {
   Dumbbell,
   ArrowUpRight
 } from 'lucide-react';
-import BookMockup from '../BookMockup';
+import FeaturedBookPromo from '../FeaturedBookPromo';
 
 export default function ArticleNitricOxide({ post, onLockerClick }) {
   const [activeFaq, setActiveFaq] = useState(null);
@@ -531,6 +531,52 @@ export default function ArticleNitricOxide({ post, onLockerClick }) {
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
+
+        {/* COMPANION INTERLINK: OTC ED TREATMENTS */}
+        <div className="my-6 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>OTC Supplement &amp; Treatment Audit</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              Over-the-Counter ED Treatments: L-Citrulline, Pycnogenol, Eroxon &amp; Safety Warnings
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Compare which non-prescription nitric oxide supplements have real trial data versus risky gas-station pill traps.
+            </div>
+          </div>
+          <Link
+            to="/blog/over-the-counter-erectile-dysfunction-treatments-guide"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read OTC ED Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        {/* COMPANION INTERLINK: NATURAL SUPPLEMENTS FOR ED */}
+        <div className="my-6 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Herbs, Minerals &amp; L-Citrulline Research</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Best Natural Supplements for Erectile Dysfunction: Science-Backed Herbs, Minerals &amp; Vitamins
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Explore clinical findings on L-Citrulline (1,500 mg/day), Panax ginseng, Pycnogenol, Zinc, and Magnesium.
+            </div>
+          </div>
+          <Link
+            to="/blog/best-natural-supplements-erectile-dysfunction-guide"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read Supplements Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
       </section>
 
       {/* CHAPTER 10: FAQS */}
@@ -594,38 +640,13 @@ export default function ArticleNitricOxide({ post, onLockerClick }) {
       </section>
 
       {/* BOTTOM CONVERSION CARD */}
-      <div className="mt-16 p-8 sm:p-10 rounded-3xl bg-gradient-to-b from-[#181a28] via-[#141622] to-[#0e1018] border border-[#c5a059]/50 shadow-2xl text-center relative overflow-hidden">
-        <div className="max-w-2xl mx-auto space-y-6 relative z-10">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1f2334] border border-[#c5a059]/50 text-[#dfc58b] text-xs font-semibold tracking-wider uppercase">
-            <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
-            <span>FREE COMPREHENSIVE COMPANION GUIDE</span>
-          </div>
-
-          <h3 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-[#fbf9f4] leading-tight">
-            Ready to Take Your Training Further?
-          </h3>
-
-          <p className="text-sm sm:text-base text-[#cbc7be] font-light leading-relaxed">
-            Nutrition provides the foundation, but lasting control comes from combining circulation support with pelvic floor awareness and arousal pacing. Download the complete 68-page book <strong>"The Art of Stamina"</strong> now for free.
-          </p>
-
-          <div className="my-6 flex justify-center cursor-pointer" onClick={onLockerClick}>
-            <a href="javascript:void(0);" onClick={onLockerClick} className="no-underline">
-              <BookMockup size="normal" />
-            </a>
-          </div>
-
-          <div className="max-w-md mx-auto space-y-3">
-            <a
-              href="javascript:void(0);"
-              onClick={onLockerClick}
-              className="w-full py-4 px-6 rounded-xl text-base font-extrabold tracking-wider uppercase text-[#0b0c10] bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] hover:brightness-110 active:scale-[0.99] transition-all shadow-[0_8px_30px_rgba(197,160,89,0.35)] flex items-center justify-center gap-3 cursor-pointer no-underline"
-            >
-              <span>GET FREE BOOK NOW</span>
-            </a>
-          </div>
-        </div>
-      </div>
+      <FeaturedBookPromo
+        variant="full"
+        kicker="FEATURED BOOK · BY MICHAEL MANNING"
+        headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+        description="Nitric oxide nutrition provides the vascular foundation. Explore Michael Manning's E.D. Elixir to discover the complete all-natural protocol for stronger blood flow, reliable firmness, and lasting confidence."
+        ctaLabel="GET E.D. ELIXIR NOW"
+      />
 
     </div>
   );

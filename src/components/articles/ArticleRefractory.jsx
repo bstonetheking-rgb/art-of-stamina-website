@@ -19,7 +19,7 @@ import {
   Sliders,
   Scale
 } from 'lucide-react';
-import BookMockup from '../BookMockup';
+import FeaturedBookPromo from '../FeaturedBookPromo';
 
 export default function ArticleRefractory({ post, onLockerClick }) {
   const [activeFaq, setActiveFaq] = useState(null);
@@ -551,30 +551,13 @@ export default function ArticleRefractory({ post, onLockerClick }) {
       </section>
 
       {/* MID-ARTICLE PROMO BANNER */}
-      <div className="my-10 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-[#171926] via-[#12141e] to-[#181a28] border border-[#c5a059]/40 shadow-2xl flex flex-col sm:flex-row items-center gap-6">
-        <div className="flex-shrink-0 cursor-pointer" onClick={onLockerClick}>
-          <BookMockup size="compact" />
-        </div>
-        <div className="space-y-3 text-center sm:text-left flex-1">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#c5a059]/10 border border-[#c5a059]/30 text-[#dfc58b] text-[11px] font-bold uppercase tracking-wider">
-            <Sparkles className="w-3 h-3 text-[#c5a059]" />
-            <span>Complete Mastery Guide</span>
-          </div>
-          <h4 className="font-serif font-bold text-xl sm:text-2xl text-[#fbf9f4]">
-            Master the Full Sexual Stamina &amp; Recovery Blueprint
-          </h4>
-          <p className="text-xs sm:text-sm text-[#9e9fad] leading-relaxed">
-            Unlock the comprehensive 68-page PDF manual covering autonomic recovery protocols, pelvic relaxation drills, nitric oxide nutrition, and partner communication scripts.
-          </p>
-          <a
-            href="javascript:void(0);"
-            onClick={onLockerClick}
-            className="inline-flex items-center gap-2 py-3 px-6 rounded-xl bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] text-[#0b0c10] font-extrabold text-xs tracking-wider uppercase shadow-lg hover:brightness-110 active:scale-95 transition-all no-underline cursor-pointer"
-          >
-            <span>DOWNLOAD FREE EBOOK (PDF)</span>
-          </a>
-        </div>
-      </div>
+      <FeaturedBookPromo
+        variant="compact"
+        kicker="FEATURED BOOK · BY MICHAEL MANNING"
+        headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+        description="Support healthy circulation and faster recovery confidence naturally. Explore Michael Manning's E.D. Elixir for step-by-step vascular and lifestyle protocols."
+        ctaLabel="GET E.D. ELIXIR NOW"
+      />
 
       {/* CHAPTER 6 */}
       <section id="refractory-ch6" className="scroll-mt-24 space-y-5">
@@ -876,31 +859,13 @@ export default function ArticleRefractory({ post, onLockerClick }) {
         </p>
 
         {/* READY TO BUILD STAMINA SYSTEM CTA BOX */}
-        <div className="my-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#1b1e2c] via-[#12141f] to-[#1a1c2b] border-2 border-[#c5a059] shadow-2xl space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#c5a059]/20 text-[#dfc58b] text-xs font-bold uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
-            <span>Comprehensive Educational Curriculum</span>
-          </div>
-          <h3 className="font-serif font-bold text-2xl text-[#fbf9f4]">
-            Ready to Build a More Complete Stamina System?
-          </h3>
-          <p className="text-sm text-[#cbc7be] leading-relaxed">
-            The refractory period is just one part of the bigger picture. Building better sexual confidence involves understanding arousal, managing performance anxiety, improving lifestyle habits, developing body awareness, and learning how your own sexual response works.
-          </p>
-          <p className="text-sm text-[#cbc7be] leading-relaxed">
-            The complete <strong>Art of Stamina</strong> approach brings these areas together into one structured system designed to help men develop greater awareness, confidence, and control over time.
-          </p>
-          
-          <div className="pt-2">
-            <a
-              href="javascript:void(0);"
-              onClick={onLockerClick}
-              className="inline-flex items-center gap-2.5 py-3.5 px-8 rounded-xl bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] text-[#0b0c10] font-black text-sm tracking-wider uppercase shadow-xl hover:brightness-110 active:scale-95 transition-all no-underline cursor-pointer"
-            >
-              <span>👉 Explore the full Stamina Mastery eBook (PDF)</span>
-            </a>
-          </div>
-        </div>
+        <FeaturedBookPromo
+          variant="compact"
+          kicker="FEATURED BOOK · BY MICHAEL MANNING"
+          headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+          description="Take the next step toward stronger blood flow and natural confidence. Access Michael Manning's E.D. Elixir to discover the full natural protocol."
+          ctaLabel="GET E.D. ELIXIR NOW"
+        />
 
         {/* MEDICAL DISCLAIMER */}
         <div className="p-4 rounded-xl bg-[#0f1118] border border-white/5 text-xs text-[#71737e] italic leading-relaxed">

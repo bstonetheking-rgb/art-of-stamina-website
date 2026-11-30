@@ -23,7 +23,7 @@ import {
   ArrowUpRight,
   BookOpen
 } from 'lucide-react';
-import BookMockup from '../BookMockup';
+import FeaturedBookPromo from '../FeaturedBookPromo';
 
 export default function ArticleSoloLab({ post, onLockerClick }) {
   const [activeFaq, setActiveFaq] = useState(null);
@@ -530,30 +530,13 @@ export default function ArticleSoloLab({ post, onLockerClick }) {
         </div>
 
         {/* MID-ARTICLE BOOK PROMO BANNER */}
-        <div className="my-10 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-[#171926] via-[#12141e] to-[#181a28] border border-[#c5a059]/40 shadow-2xl flex flex-col sm:flex-row items-center gap-6">
-          <div className="flex-shrink-0 cursor-pointer" onClick={onLockerClick}>
-            <BookMockup size="compact" />
-          </div>
-          <div className="space-y-3 text-center sm:text-left flex-1">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#c5a059]/10 border border-[#c5a059]/30 text-[#dfc58b] text-[11px] font-bold uppercase tracking-wider">
-              <Sparkles className="w-3 h-3 text-[#c5a059]" />
-              <span>Full Educational Manual</span>
-            </div>
-            <h4 className="font-serif font-bold text-xl sm:text-2xl text-[#fbf9f4]">
-              Master the Complete Behavioral Protocols
-            </h4>
-            <p className="text-xs sm:text-sm text-[#9e9fad] leading-relaxed">
-              Unlock the comprehensive 68-page PDF guide containing detailed step-by-step solo logs, pacing cues, and partner communication frameworks.
-            </p>
-            <a
-              href="javascript:void(0);"
-              onClick={onLockerClick}
-              className="inline-flex items-center gap-2 py-3 px-6 rounded-xl bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] text-[#0b0c10] font-extrabold text-xs tracking-wider uppercase shadow-lg hover:brightness-110 active:scale-95 transition-all no-underline cursor-pointer"
-            >
-              <span>DOWNLOAD FREE EBOOK (PDF)</span>
-            </a>
-          </div>
-        </div>
+        <FeaturedBookPromo
+          variant="compact"
+          kicker="FEATURED BOOK · BY MICHAEL MANNING"
+          headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+          description="Pair behavioral awareness with natural vascular and nitric oxide support. Access Michael Manning's E.D. Elixir to support reliable firmness and bedroom confidence."
+          ctaLabel="GET E.D. ELIXIR NOW"
+        />
       </section>
 
       {/* CHAPTER 6: BREATHING & TENSION */}
@@ -893,27 +876,13 @@ export default function ArticleSoloLab({ post, onLockerClick }) {
         </p>
 
         {/* BOTTOM FINAL CTA CARD */}
-        <div className="my-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#1b1f30] via-[#141624] to-[#0f111a] border border-[#c5a059]/50 shadow-2xl text-center space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#c5a059]/15 border border-[#c5a059]/40 text-[#dfc58b] text-xs font-bold uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
-            <span>Complete Digital Guide Available</span>
-          </div>
-          <h3 className="font-serif font-bold text-2xl sm:text-3xl text-[#fbf9f4]">
-            Download The Art of Stamina (Free PDF)
-          </h3>
-          <p className="text-sm text-[#a8a69d] max-w-xl mx-auto leading-relaxed">
-            👉 Explore the complete <strong>The Art of Stamina eBook</strong> for a structured approach to arousal awareness, breathing, pelvic relaxation, lifestyle habits, and building greater sexual confidence over time.
-          </p>
-          <div className="pt-2 flex justify-center">
-            <a
-              href="javascript:void(0);"
-              onClick={onLockerClick}
-              className="py-4 px-8 rounded-xl text-base font-extrabold tracking-wider uppercase text-[#0b0c10] bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] hover:brightness-110 active:scale-95 transition-all shadow-[0_8px_30px_rgba(197,160,89,0.35)] flex items-center justify-center gap-3 cursor-pointer no-underline"
-            >
-              <span>GET THE FREE GUIDE NOW</span>
-            </a>
-          </div>
-        </div>
+        <FeaturedBookPromo
+          variant="full"
+          kicker="FEATURED BOOK · BY MICHAEL MANNING"
+          headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+          description="Explore Michael Manning's E.D. Elixir for a natural, practical approach to healthy blood flow, stronger erections, and lasting confidence."
+          ctaLabel="GET E.D. ELIXIR NOW"
+        />
 
         {/* MEDICAL DISCLAIMER */}
         <div className="p-5 rounded-xl bg-[#0e1017] border border-white/10 text-xs text-[#7e808c] leading-relaxed">

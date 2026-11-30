@@ -88,7 +88,94 @@ import edEhsVascularImg from '../assets/images/ed_ehs_vascular_chart_17949302765
 import edRemSleepImg from '../assets/images/ed_rem_sleep_chart_clean_1794930292997.jpg';
 import edRestorationHabitsImg from '../assets/images/ed_restoration_habits_1794930278666.jpg';
 
+// Asset paths for Over-the-Counter Erectile Dysfunction Treatments article
+import otcEdHeroImg from '../assets/images/otc_ed_treatments_hero_1796047696756.jpg';
+import otcSafetyChartImg from '../assets/images/otc_safety_vs_hidden_chart_clean_1796047712056.jpg';
+import otcSupplementsImg from '../assets/images/otc_supplements_science_1796047697107.jpg';
+import otcHabitsImg from '../assets/images/otc_cardio_habits_foundation_1796047698049.jpg';
+
+// Asset paths for Natural Supplements for Erectile Dysfunction article
+import naturalSuppHeroImg from '../assets/images/natural_supplements_hero_1796049751143.jpg';
+import threePathwaysImg from '../assets/images/three_erection_pathways_visual_1796049751749.jpg';
+import mineralsWholeFoodsImg from '../assets/images/minerals_vitamins_wholefoods_1796049752782.jpg';
+import ashwagandhaCalmImg from '../assets/images/ashwagandha_stress_calm_1796049753498.jpg';
+
 export const BLOG_POSTS = [
+  {
+    id: "best-natural-supplements-erectile-dysfunction-guide",
+    slug: "best-natural-supplements-erectile-dysfunction-guide",
+    title: "The Best Natural Supplements for Erectile Dysfunction: Science-Backed Herbs, Minerals, and Vitamins That Actually Work",
+    fullTitle: "The Best Natural Supplements for Erectile Dysfunction: Science-Backed Herbs, Minerals, and Vitamins That Actually Work",
+    subtitle: "An evidence-based clinical breakdown of L-Citrulline, Panax Ginseng, Pycnogenol, Zinc, Magnesium, Vitamin D3, and Ashwagandha—plus which hyped herbs fall short and how to build a safe routine.",
+    publishedDate: "November 2026",
+    readTime: "15 min read",
+    category: "Vascular & Clinical Health",
+    targetKeywords: "best natural supplement for erectile dysfunction, natural supplements for ED, herbs for erectile dysfunction, L-citrulline for ED, best vitamins for erectile dysfunction, natural Viagra alternatives, supplements for harder erections",
+    author: {
+      name: "Art of Stamina Clinical Health Lab",
+      role: "Botanical Pharmacology & Vascular Nutrition",
+      avatar: "SUPP"
+    },
+    heroImage: naturalSuppHeroImg,
+    heroImageAlt: "Science-backed natural supplements, herbal roots, botanical capsules, and whole micronutrients for male vascular health",
+    images: {
+      hero: naturalSuppHeroImg,
+      threePathways: threePathwaysImg,
+      wholeFoods: mineralsWholeFoodsImg,
+      ashwagandhaCalm: ashwagandhaCalmImg,
+    },
+    toc: [
+      { id: "ns-intro", title: "Introduction: Navigating the Supplement Jungle" },
+      { id: "ns-ch1", title: "1. What an ED Supplement Is Supposed to Do" },
+      { id: "ns-ch2", title: "2. L-Citrulline — Blood Flow & Nitric Oxide" },
+      { id: "ns-ch3", title: "3. Panax Ginseng — Traditional Herb & Trials" },
+      { id: "ns-ch4", title: "4. Pycnogenol — Pine Bark Extract Claims" },
+      { id: "ns-ch5", title: "5. Zinc and Magnesium — Core Minerals" },
+      { id: "ns-ch6", title: "6. Vitamin D3 — The Nutrient Worth Checking" },
+      { id: "ns-ch7", title: "7. Ashwagandha — Stress-Related ED" },
+      { id: "ns-ch8", title: "8. The Hype List — Tribulus, Maca & Yohimbine" },
+      { id: "ns-ch9", title: "9. Building a Sensible Supplement Routine" },
+      { id: "ns-faq", title: "10. Frequently Asked Questions" },
+      { id: "ns-conclusion", title: "Conclusion: Better Health Before Stacks" },
+    ],
+  },
+  {
+    id: "over-the-counter-erectile-dysfunction-treatments-guide",
+    slug: "over-the-counter-erectile-dysfunction-treatments-guide",
+    title: "Over-the-Counter Erectile Dysfunction Treatments: What Works, What’s Dangerous, and What’s a Waste of Money",
+    fullTitle: "Over-the-Counter Erectile Dysfunction Treatments: What Works, What’s Dangerous, and What’s a Waste of Money",
+    subtitle: "An evidence-based review of topical OTC gels like Eroxon, studied supplements (L-Citrulline, Panax Ginseng, Pycnogenol), hidden-drug pill hazards, mechanical devices, and circulation habits.",
+    publishedDate: "November 2026",
+    readTime: "16 min read",
+    category: "Vascular & Clinical Health",
+    targetKeywords: "erectile dysfunction treatment over the counter, OTC ED treatments, over the counter male enhancement, best OTC ED pills, natural over the counter ED remedies, non prescription ED treatments, Eroxon gel review",
+    author: {
+      name: "Art of Stamina Clinical Health Lab",
+      role: "Pharmacology & Vascular Physiology",
+      avatar: "OTC"
+    },
+    heroImage: otcEdHeroImg,
+    heroImageAlt: "Over-the-counter erectile dysfunction treatments, topical gels, studied supplements and pharmacy safety",
+    images: {
+      hero: otcEdHeroImg,
+      safetyChart: otcSafetyChartImg,
+      supplements: otcSupplementsImg,
+      habits: otcHabitsImg,
+    },
+    toc: [
+      { id: "otc-intro", title: "Introduction: The Search for a Private Solution" },
+      { id: "otc-ch1", title: "1. Real Medicine vs. Dietary Supplements" },
+      { id: "otc-ch2", title: "2. Topical OTC Treatments (Eroxon Review)" },
+      { id: "otc-ch3", title: "3. Gas Station Pills & Male Enhancement Honey" },
+      { id: "otc-ch4", title: "4. Studied OTC Supplements (L-Citrulline & Ginseng)" },
+      { id: "otc-ch5", title: "5. Supplements That Are More Hype Than Help" },
+      { id: "otc-ch6", title: "6. Mechanical OTC Devices: Pumps & Rings" },
+      { id: "otc-ch7", title: "7. The Zero-Dollar Everyday Habits Approach" },
+      { id: "otc-ch8", title: "8. When to Stop Self-Treating & See a Doctor" },
+      { id: "otc-faq", title: "9. Frequently Asked Questions" },
+      { id: "otc-conclusion", title: "Conclusion: Be Smart, Be Safe, Rebuild" },
+    ],
+  },
   {
     id: "early-warning-signs-erectile-dysfunction-natural-fixes",
     slug: "early-warning-signs-erectile-dysfunction-natural-fixes",

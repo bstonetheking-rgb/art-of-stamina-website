@@ -24,7 +24,8 @@ import {
   Compass,
   Check
 } from 'lucide-react';
-import BookMockup from '../BookMockup';
+import FeaturedBookPromo from '../FeaturedBookPromo';
+import { FEATURED_BOOK } from '../../config';
 
 export default function ArticleDopamineReset({ post, onLockerClick }) {
   // Accordion FAQ state
@@ -862,12 +863,14 @@ export default function ArticleDopamineReset({ post, onLockerClick }) {
                   : 'Optimal receptor density. Continue sensate focus drills to reinforce top-down autonomic composure.'}
               </p>
             </div>
-            <button
-              onClick={onLockerClick}
-              className="flex-shrink-0 px-5 py-2.5 rounded-lg bg-gradient-to-r from-[#c5a059] to-[#dfc58b] text-black font-bold text-xs hover:brightness-110 transition-all shadow-lg shadow-[#c5a059]/20"
+            <a
+              href={FEATURED_BOOK.offerUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-shrink-0 px-5 py-2.5 rounded-lg bg-gradient-to-r from-[#c5a059] to-[#dfc58b] text-black font-bold text-xs hover:brightness-110 transition-all shadow-lg shadow-[#c5a059]/20 no-underline"
             >
-              Get Full Reset Calendar &rarr;
-            </button>
+              Get E.D. Elixir &rarr;
+            </a>
           </div>
         </div>
       </section>
@@ -958,29 +961,13 @@ export default function ArticleDopamineReset({ post, onLockerClick }) {
           </p>
 
           {/* EBOOK BRIDGE CTA */}
-          <div className="my-8 p-6 sm:p-8 rounded-2xl bg-[#0c0e17] border border-[#c5a059]/40 flex flex-col md:flex-row items-center gap-6 shadow-2xl">
-            <div className="w-40 sm:w-48 flex-shrink-0">
-              <BookMockup />
-            </div>
-            <div className="space-y-4 text-center md:text-left">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#c5a059]/10 text-[#dfc58b] text-xs font-mono">
-                <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
-                <span>The Master Blueprint</span>
-              </div>
-              <h3 className="text-xl sm:text-2xl font-serif font-bold text-[#fbf9f4]">
-                Unlock the 30-Day Digital Detox Calendar &amp; Neural Rewiring Drills
-              </h3>
-              <p className="text-xs sm:text-sm text-[#8e909a] leading-relaxed">
-                Inside the <strong>Stamina Mastery Comprehensive eBook</strong>, get the full daily tracking schedules, neuro-cognitive exercises, sensate focus protocols, and autonomic reset routines designed to give you effortless command in the bedroom.
-              </p>
-              <button
-                onClick={onLockerClick}
-                className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-[#c5a059] to-[#dfc58b] text-black font-bold text-sm tracking-wide hover:brightness-110 transition-all shadow-xl shadow-[#c5a059]/20"
-              >
-                Start Your Neural Reset Today &rarr;
-              </button>
-            </div>
-          </div>
+          <FeaturedBookPromo
+            variant="compact"
+            kicker="FEATURED BOOK · BY MICHAEL MANNING"
+            headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+            description="Pair neurological recalibration with natural blood-flow restoration. Access Michael Manning's E.D. Elixir to support stronger erections, vascular vitality, and effortless bedroom confidence."
+            ctaLabel="GET E.D. ELIXIR NOW"
+          />
 
           <div className="text-xs text-[#8e909a] italic border-t border-white/5 pt-4">
             Educational disclaimer: This masterclass is published for educational and scientific informational purposes and does not constitute medical diagnosis or clinical treatment. Always consult with a licensed healthcare provider for persistent sexual health or psychological concerns.

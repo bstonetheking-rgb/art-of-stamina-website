@@ -21,7 +21,7 @@ import {
   Wind,
   ArrowUpRight
 } from 'lucide-react';
-import BookMockup from '../BookMockup';
+import FeaturedBookPromo from '../FeaturedBookPromo';
 
 export default function ArticleLifestyle({ post, onLockerClick }) {
   const [activeScheduleItem, setActiveScheduleItem] = useState(0);
@@ -213,6 +213,29 @@ export default function ArticleLifestyle({ post, onLockerClick }) {
             className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
           >
             <span>Read ED Warning Signs</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        {/* COMPANION INTERLINK: OTC ED TREATMENTS */}
+        <div className="my-6 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Lifestyle vs. Shortcuts</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              Over-the-Counter ED Treatments: What Works &amp; The Zero-Dollar Habits Approach
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Why brisk walking, smoking cessation, and sleep consistently outperform unverified store-bought male enhancement pills.
+            </div>
+          </div>
+          <Link
+            to="/blog/over-the-counter-erectile-dysfunction-treatments-guide"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read OTC ED Guide</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
@@ -449,36 +472,13 @@ export default function ArticleLifestyle({ post, onLockerClick }) {
       </section>
 
       {/* MID-ARTICLE CTA BOX */}
-      <div className="my-10 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#181a26] via-[#12141f] to-[#0c0d14] border-2 border-[#c5a059]/40 shadow-2xl relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-64 h-64 bg-[#c5a059]/10 rounded-full blur-3xl pointer-events-none" />
-        
-        <div className="flex flex-col sm:flex-row items-center gap-6 relative z-10">
-          <div className="w-32 flex-shrink-0 cursor-pointer" onClick={onLockerClick}>
-            <BookMockup size="compact" />
-          </div>
-
-          <div className="space-y-3 text-center sm:text-left flex-1">
-            <span className="text-[11px] font-serif font-bold text-[#dfc58b] tracking-widest uppercase">
-              COMPLETE 68-PAGE CLINICAL SYSTEM
-            </span>
-            <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#fbf9f4] leading-snug">
-              Master the Stamina Lifestyle &amp; Neuromuscular Control
-            </h3>
-            <p className="text-xs sm:text-sm text-[#8e909a] leading-relaxed">
-              Download the complete guide with daily habit blueprints, reverse kegel routines, nutrition protocols, and autonomic pacing drills.
-            </p>
-            <div className="pt-2 flex flex-col sm:flex-row items-center gap-3">
-              <button
-                onClick={onLockerClick}
-                className="w-full sm:w-auto px-6 py-3 rounded-xl bg-[#c5a059] text-black font-extrabold text-xs uppercase tracking-wider hover:brightness-110 transition-all cursor-pointer shadow-lg"
-              >
-                Instant Free Access (PDF)
-              </button>
-              <span className="text-[11px] text-[#7d808f]">100% Free · Unabridged Edition</span>
-            </div>
-          </div>
-        </div>
-      </div>
+      <FeaturedBookPromo
+        variant="compact"
+        kicker="FEATURED BOOK · BY MICHAEL MANNING"
+        headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+        description="Build on your daily lifestyle foundation with Michael Manning's natural protocols for healthy blood flow, stronger erections, and lasting bedroom confidence."
+        ctaLabel="GET E.D. ELIXIR NOW"
+      />
 
       {/* CHAPTER 7: CHRONIC STRESS AND TRANSITIONS */}
       <section id="life-ch7" className="scroll-mt-24 space-y-6 pt-6 border-t border-white/10">
@@ -679,24 +679,37 @@ export default function ArticleLifestyle({ post, onLockerClick }) {
           Every walk, every good night's sleep, every workout, every healthier meal, and every step away from chronic stress can become part of taking better care of yourself.
         </p>
 
-        {/* READY TO TAKE TRAINING FURTHER CTA */}
-        <div className="mt-8 p-6 sm:p-8 rounded-2xl bg-[#141724] border border-[#c5a059]/40 space-y-4">
-          <h3 className="font-serif font-bold text-xl text-[#fbf9f4]">
-            Ready to Take Your Training Further?
-          </h3>
-          <p className="text-xs sm:text-sm text-[#b8b5ab] leading-relaxed">
-            Lifestyle is the foundation, but practical improvement comes from combining that foundation with skills you can practice consistently. Discover how to integrate your daily habits with practical techniques for better awareness, control, and sexual confidence.
-          </p>
-          <div className="pt-2">
-            <button
-              onClick={onLockerClick}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#c5a059] text-black font-extrabold text-xs uppercase tracking-wider hover:brightness-110 transition-all cursor-pointer shadow-lg"
-            >
-              <Sparkles className="w-4 h-4" />
-              <span>Explore the Full Stamina Mastery eBook (Free PDF)</span>
-            </button>
+        {/* COMPANION INTERLINK: NATURAL SUPPLEMENTS FOR ED */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Targeted Micronutrients &amp; Botanicals</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Best Natural Supplements for Erectile Dysfunction: Science-Backed Herbs, Minerals &amp; Vitamins
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Once daily sleep, exercise, and nutrition habits are locked in, review the clinical evidence on L-Citrulline, Zinc, Magnesium, and Vitamin D3.
+            </div>
           </div>
+          <Link
+            to="/blog/best-natural-supplements-erectile-dysfunction-guide"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read Supplements Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
         </div>
+
+        {/* READY TO TAKE TRAINING FURTHER CTA */}
+        <FeaturedBookPromo
+          variant="compact"
+          kicker="FEATURED BOOK · BY MICHAEL MANNING"
+          headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+          description="Combine healthy daily habits with Michael Manning's targeted all-natural approach to support healthy circulation, firmness, and lasting confidence."
+          ctaLabel="GET E.D. ELIXIR NOW"
+        />
 
         {/* MEDICAL DISCLAIMER */}
         <p className="text-[11px] text-[#7d808f] italic border-t border-white/10 pt-4">

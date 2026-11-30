@@ -21,7 +21,7 @@ import {
   Copy
 } from 'lucide-react';
 import { BLOG_POSTS } from '../data/blogData';
-import { BRAND } from '../config';
+import { BRAND, FEATURED_BOOK } from '../config';
 import ArticleNitricOxide from '../components/articles/ArticleNitricOxide';
 import ArticleStamina from '../components/articles/ArticleStamina';
 import ArticlePsychology from '../components/articles/ArticlePsychology';
@@ -36,10 +36,11 @@ import ArticleDopamineReset from '../components/articles/ArticleDopamineReset';
 import ArticlePelvicFreedom from '../components/articles/ArticlePelvicFreedom';
 import ArticleThermalArchitecture from '../components/articles/ArticleThermalArchitecture';
 import ArticleEarlyWarningED from '../components/articles/ArticleEarlyWarningED';
-import BookMockup from '../components/BookMockup';
-import { triggerContentLocker } from '../utils/locker';
+import ArticleOtcEdTreatments from '../components/articles/ArticleOtcEdTreatments';
+import ArticleNaturalSupplementsED from '../components/articles/ArticleNaturalSupplementsED';
+import FeaturedBookPromo from '../components/FeaturedBookPromo';
 
-export default function BlogPostPage({ onOpenGuide }) {
+export default function BlogPostPage() {
   const { slug } = useParams();
   const navigate = useNavigate();
   const [copied, setCopied] = useState(false);
@@ -62,8 +63,8 @@ export default function BlogPostPage({ onOpenGuide }) {
     };
   }, [post]);
 
-  const handleLockerClick = (e) => {
-    triggerContentLocker(e);
+  const handleLockerClick = () => {
+    // Articles now render direct links to FEATURED_BOOK.offerUrl via FeaturedBookPromo
   };
 
   const handleShare = () => {
@@ -113,11 +114,12 @@ export default function BlogPostPage({ onOpenGuide }) {
           </div>
 
           <a
-            href="javascript:void(0);"
-            onClick={handleLockerClick}
+            href={FEATURED_BOOK.offerUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-1 text-[#dfc58b] hover:underline font-bold uppercase tracking-wider no-underline cursor-pointer"
           >
-            <span>GET FREE BOOK</span>
+            <span>GET E.D. ELIXIR</span>
             <ChevronRight className="w-3 h-3 text-[#c5a059]" />
           </a>
         </div>
@@ -143,7 +145,7 @@ export default function BlogPostPage({ onOpenGuide }) {
               to="/" 
               className="text-xs text-[#b8b5ab] hover:text-[#dfc58b] font-medium transition-colors hidden sm:block no-underline"
             >
-              Main Book
+              Featured Book
             </Link>
             <Link 
               to="/blog" 
@@ -172,12 +174,13 @@ export default function BlogPostPage({ onOpenGuide }) {
             </button>
 
             <a
-              href="javascript:void(0);"
-              onClick={handleLockerClick}
+              href={FEATURED_BOOK.offerUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="py-2 px-3.5 sm:px-4 rounded-lg bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] text-[#0b0c10] font-extrabold text-xs tracking-wider uppercase shadow-md hover:brightness-110 active:scale-95 transition-all flex items-center gap-1.5 no-underline cursor-pointer"
             >
-              <Download className="w-3.5 h-3.5" />
-              <span>CLAIM BOOK</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+              <span>GET E.D. ELIXIR</span>
             </a>
           </div>
         </div>
@@ -410,27 +413,7 @@ export default function BlogPostPage({ onOpenGuide }) {
               </div>
 
               {/* Sidebar Book Promotion */}
-              <div className="p-6 rounded-2xl bg-gradient-to-b from-[#181a28] to-[#12141f] border border-[#c5a059]/40 shadow-xl text-center space-y-4">
-                <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-widest">
-                  COMPLIMENTARY ACCESS
-                </div>
-                <div className="font-serif font-bold text-lg text-white">
-                  The Art of Stamina
-                </div>
-                <p className="text-xs text-[#8e909a] font-light">
-                  Get the complete 68-page practical manual with clinical pacing drills and pelvic regimens.
-                </p>
-                <div className="flex justify-center cursor-pointer" onClick={handleLockerClick}>
-                  <BookMockup size="compact" />
-                </div>
-                <a
-                  href="javascript:void(0);"
-                  onClick={handleLockerClick}
-                  className="block w-full py-3 rounded-xl bg-[#c5a059] text-black font-extrabold text-xs uppercase tracking-wider hover:brightness-110 transition-all no-underline cursor-pointer shadow-md"
-                >
-                  DOWNLOAD FREE PDF
-                </a>
-              </div>
+              <FeaturedBookPromo variant="sidebar" ctaLabel="ACCESS E.D. ELIXIR" />
 
             </div>
           </aside>
@@ -463,7 +446,11 @@ export default function BlogPostPage({ onOpenGuide }) {
           <article className="lg:col-span-8 space-y-12">
             
             {/* Conditional Rendering of Specific Full Article */}
-            {post.id === 'early-warning-signs-erectile-dysfunction-natural-fixes' ? (
+            {post.id === 'best-natural-supplements-erectile-dysfunction-guide' ? (
+              <ArticleNaturalSupplementsED post={post} />
+            ) : post.id === 'over-the-counter-erectile-dysfunction-treatments-guide' ? (
+              <ArticleOtcEdTreatments post={post} />
+            ) : post.id === 'early-warning-signs-erectile-dysfunction-natural-fixes' ? (
               <ArticleEarlyWarningED post={post} onLockerClick={handleLockerClick} />
             ) : post.id === 'cold-exposure-contrast-therapy-autonomic-conditioning-stamina' ? (
               <ArticleThermalArchitecture post={post} onLockerClick={handleLockerClick} />
@@ -584,36 +571,14 @@ export default function BlogPostPage({ onOpenGuide }) {
               </div>
             </div>
 
-            {/* BOTTOM BOOK DOWNLOAD PROMO */}
-            <div className="mt-12 p-8 rounded-3xl bg-gradient-to-b from-[#1c1f2e] via-[#141622] to-[#0e1018] border border-[#c5a059]/60 shadow-2xl text-center space-y-6">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#202538] border border-[#c5a059]/40 text-[#dfc58b] text-xs font-semibold tracking-wider uppercase">
-                <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
-                <span>CLAIM YOUR FREE COPY</span>
-              </div>
-
-              <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#fbf9f4]">
-                Ready to Master Lasting Stamina &amp; Complete Control?
-              </h3>
-
-              <p className="text-sm text-[#cbc7be] font-light max-w-xl mx-auto leading-relaxed">
-                Download the complete 68-page <strong>"The Art of Stamina"</strong> book today for free. Includes the 12-Week Progressive Regimen, Audio-Paced Breathing Exercises, and Partner Communication Playbooks.
-              </p>
-
-              <div className="my-6 flex justify-center cursor-pointer" onClick={handleLockerClick}>
-                <BookMockup size="normal" />
-              </div>
-
-              <div className="max-w-md mx-auto">
-                <a
-                  href="javascript:void(0);"
-                  onClick={handleLockerClick}
-                  className="w-full py-4 px-6 rounded-xl text-sm sm:text-base font-extrabold tracking-wider uppercase text-[#0b0c10] bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] hover:brightness-110 active:scale-[0.99] transition-all shadow-[0_8px_30px_rgba(197,160,89,0.35)] flex items-center justify-center gap-2 cursor-pointer no-underline"
-                >
-                  <Download className="w-4 h-4" />
-                  <span>DOWNLOAD FREE 68-PAGE BOOK</span>
-                </a>
-              </div>
-            </div>
+            {/* BOTTOM BOOK PROMO */}
+            <FeaturedBookPromo
+              variant="full"
+              kicker="FEATURED BOOK · BY MICHAEL MANNING"
+              headline={`${FEATURED_BOOK.title}: ${FEATURED_BOOK.subtitle}`}
+              description={`Take the next step beyond this article. Access ${FEATURED_BOOK.author}'s natural protocol inside ${FEATURED_BOOK.title} for stronger circulation, reliable firmness, and lasting confidence.`}
+              ctaLabel="GET E.D. ELIXIR NOW"
+            />
 
           </article>
         </div>
@@ -646,9 +611,9 @@ export default function BlogPostPage({ onOpenGuide }) {
                 </li>
               ))}
               <li>
-                <Link to="/" className="hover:text-[#dfc58b] transition-colors no-underline block">
-                  Main Book Download (Home)
-                </Link>
+                <a href={FEATURED_BOOK.offerUrl} target="_blank" rel="noopener noreferrer" className="hover:text-[#dfc58b] transition-colors no-underline block font-semibold text-[#dfc58b]">
+                  {FEATURED_BOOK.title} by {FEATURED_BOOK.author}
+                </a>
               </li>
               <li>
                 <Link to="/blog" className="hover:text-[#dfc58b] transition-colors no-underline block">
@@ -690,8 +655,8 @@ export default function BlogPostPage({ onOpenGuide }) {
             <Link to="/blog" className="hover:text-[#dfc58b] transition-colors no-underline">
               Blog Hub
             </Link>
-            <a href="javascript:void(0);" onClick={handleLockerClick} className="text-[#dfc58b] hover:underline font-bold no-underline cursor-pointer">
-              Get Free Book
+            <a href={FEATURED_BOOK.offerUrl} target="_blank" rel="noopener noreferrer" className="text-[#dfc58b] hover:underline font-bold no-underline cursor-pointer">
+              Get {FEATURED_BOOK.title}
             </a>
           </div>
         </div>

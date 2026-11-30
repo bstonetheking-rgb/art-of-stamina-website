@@ -22,7 +22,7 @@ import {
   Zap,
   Wind
 } from 'lucide-react';
-import BookMockup from '../BookMockup';
+import FeaturedBookPromo from '../FeaturedBookPromo';
 
 export default function ArticlePelvicFreedom({ post, onLockerClick }) {
   // Accordion FAQ state
@@ -926,29 +926,13 @@ export default function ArticlePelvicFreedom({ post, onLockerClick }) {
           </p>
 
           {/* EBOOK BRIDGE CARD */}
-          <div className="p-6 rounded-xl bg-black/60 border border-[#c5a059]/50 flex flex-col sm:flex-row items-center gap-6">
-            <div className="w-28 sm:w-36 flex-shrink-0">
-              <BookMockup />
-            </div>
-            <div className="space-y-3 text-center sm:text-left">
-              <div className="text-xs text-[#dfc58b] font-bold uppercase tracking-wider font-mono">
-                The Definitive Training Manual
-              </div>
-              <h4 className="text-lg sm:text-xl font-serif font-bold text-[#fbf9f4]">
-                The Art of Stamina: The Complete Neuromuscular &amp; Fascial System
-              </h4>
-              <p className="text-xs sm:text-sm text-[#a4a7b5]">
-                Inside the full Stamina Mastery Guide, you will unlock comprehensive video-guided asana sequences, pelvic floor biofeedback drills, and the 30-day structural transformation calendar.
-              </p>
-              <button
-                onClick={onLockerClick}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#c5a059] hover:bg-[#dfc58b] text-black font-bold text-xs sm:text-sm transition-all shadow-lg"
-              >
-                <span>Unlock Full Mastery eBook on Homepage</span>
-                <ArrowUpRight className="w-4 h-4" />
-              </button>
-            </div>
-          </div>
+          <FeaturedBookPromo
+            variant="compact"
+            kicker="FEATURED BOOK · BY MICHAEL MANNING"
+            headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+            description="Combine pelvic mobility with natural vascular support. Explore Michael Manning's E.D. Elixir for step-by-step protocols supporting blood flow, firmness, and sexual confidence."
+            ctaLabel="GET E.D. ELIXIR NOW"
+          />
 
           <div className="text-[11px] text-[#6b6e7b] italic border-t border-white/5 pt-3">
             Educational disclaimer: This article is for general educational and mobility fitness purposes only and does not substitute for licensed medical or physical therapy diagnosis. Persistent pelvic discomfort, numbness, or pain should always be evaluated by a certified pelvic health specialist.

@@ -27,7 +27,7 @@ import {
   ArrowUpRight,
   BookOpen
 } from 'lucide-react';
-import BookMockup from '../BookMockup';
+import FeaturedBookPromo from '../FeaturedBookPromo';
 
 export default function ArticlePsychology({ post, onLockerClick }) {
   const [activeFaq, setActiveFaq] = useState(null);
@@ -312,6 +312,29 @@ export default function ArticlePsychology({ post, onLockerClick }) {
             className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
           >
             <span>Read ED Warning Signs</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        {/* COMPANION INTERLINK: OTC ED TREATMENTS */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <BookOpen className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Supplements vs. Anxiety</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              Over-the-Counter ED Treatments: Why Pills Can’t Fix Performance Anxiety Alone
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Learn what non-prescription options work, what to avoid, and when anxiety requires mindset work over supplements.
+            </div>
+          </div>
+          <Link
+            to="/blog/over-the-counter-erectile-dysfunction-treatments-guide"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read OTC ED Guide</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
@@ -655,33 +678,37 @@ export default function ArticlePsychology({ post, onLockerClick }) {
           When you stop treating intimacy like a performance you must survive, you create the internal space to genuinely experience and master it.
         </p>
 
-        {/* READY TO BUILD STAMINA SYSTEM CTA BOX */}
-        <div className="my-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#1b1e2c] via-[#12141f] to-[#1a1c2b] border-2 border-[#c5a059] shadow-2xl space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#c5a059]/20 text-[#dfc58b] text-xs font-bold uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
-            <span>Complete Curriculum</span>
+        {/* COMPANION INTERLINK: NATURAL SUPPLEMENTS & STRESS ADAPTATION */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Stress, Cortisol &amp; Natural Compounds</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Best Natural Supplements for Erectile Dysfunction: Ashwagandha, L-Citrulline &amp; Minerals
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Discover when stress-modulating adaptogens like Ashwagandha help—plus clinical safety boundaries and hype warnings.
+            </div>
           </div>
-          <h3 className="font-serif font-bold text-2xl text-[#fbf9f4]">
-            Ready to Build a More Complete Stamina System?
-          </h3>
-          <p className="text-sm text-[#cbc7be] leading-relaxed">
-            Mental control is only one part of the bigger <strong>Art of Stamina</strong> approach. Better sexual confidence also involves understanding your arousal patterns, practicing diaphragmatic breathing, pelvic relaxation, physical fitness, communication, and healthier lifestyle habits.
-          </p>
-          <p className="text-sm text-[#cbc7be] leading-relaxed">
-            The complete <strong>Art of Stamina Mastery eBook</strong> brings these principles together into one structured system designed to help you build greater body awareness, confidence, and practical control.
-          </p>
-          
-          <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
-            <a
-              href="javascript:void(0);"
-              onClick={onLockerClick}
-              className="w-full sm:w-auto text-center py-3.5 px-8 rounded-xl bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] text-[#0b0c10] font-extrabold text-xs tracking-wider uppercase shadow-xl hover:brightness-110 active:scale-95 transition-all no-underline cursor-pointer"
-            >
-              DOWNLOAD FREE EBOOK (PDF)
-            </a>
-            <span className="text-xs text-[#8e909a]">Includes complete 68-page PDF, worksheets &amp; routines</span>
-          </div>
+          <Link
+            to="/blog/best-natural-supplements-erectile-dysfunction-guide"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read Supplements Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
         </div>
+
+        {/* READY TO BUILD STAMINA SYSTEM CTA BOX */}
+        <FeaturedBookPromo
+          variant="compact"
+          kicker="FEATURED BOOK · BY MICHAEL MANNING"
+          headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+          description="Confidence starts in both the mind and the bloodstream. Discover Michael Manning's natural approach inside E.D. Elixir to support dependable firmness and eliminate performance worry."
+          ctaLabel="GET E.D. ELIXIR NOW"
+        />
 
         {/* MEDICAL DISCLAIMER */}
         <div className="p-4 rounded-xl bg-[#0e1017] border border-white/5 text-[11px] text-[#6b6d76] leading-relaxed">

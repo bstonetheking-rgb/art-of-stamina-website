@@ -2,6 +2,8 @@
  * Art of Stamina - Configuration & Centralized Content
  */
 
+import edElixirCoverImg from "./assets/images/ed_elixir_cover_dark_1796045312219.jpg";
+
 export const GUIDE_URL = import.meta.env.VITE_GUIDE_URL || "";
 
 export const BRAND = {
@@ -13,6 +15,14 @@ export const BRAND = {
   format: "PDF Book • Instant Download",
   pagesCount: "68 Pages",
   readTime: "45 Min Read",
+};
+
+export const FEATURED_BOOK = {
+  title: "E.D. Elixir",
+  subtitle: "The Fast, Proven & All-Natural Fix for Erectile Dysfunction",
+  author: "Michael Manning",
+  imageUrl: edElixirCoverImg,
+  offerUrl: "https://www.digistore24.com/redir/323364/meetgeorgewooten9754/",
 };
 
 export const PAIN_POINTS = [

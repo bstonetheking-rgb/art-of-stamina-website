@@ -29,7 +29,7 @@ import {
   Wind,
   Zap
 } from 'lucide-react';
-import BookMockup from '../BookMockup';
+import FeaturedBookPromo from '../FeaturedBookPromo';
 
 export default function ArticleEarlyWarningED({ post, onLockerClick }) {
   // Accordion FAQ state
@@ -1188,67 +1188,63 @@ export default function ArticleEarlyWarningED({ post, onLockerClick }) {
           </p>
         </div>
 
-        {/* UNLOCK THE COMPLETE NATURAL RESTORATION BLUEPRINT */}
-        <div className="mt-10 p-6 sm:p-10 rounded-3xl bg-[#141624] border-2 border-[#c5a059]/50 shadow-2xl space-y-6">
-          <div className="text-center max-w-2xl mx-auto space-y-3">
-            <span className="text-[11px] font-mono text-[#dfc58b] uppercase tracking-widest font-bold">
-              STAMINA MASTERY GUIDE
-            </span>
-            <h3 className="font-serif font-bold text-2xl sm:text-3xl text-[#fbf9f4] text-balance">
-              Unlock the Complete Natural Restoration Blueprint
-            </h3>
-            <p className="text-xs sm:text-sm text-[#a4a7b5] leading-relaxed">
-              Spotting the early warning signs is only the beginning. Building healthier habits and understanding how your body works are the next steps. Inside our <strong>Stamina Mastery Guide</strong>, you will find practical information designed to help you improve your daily habits, support better circulation, and build a healthier approach to sexual wellness.
-            </p>
-          </div>
-
-          <div className="flex flex-col md:flex-row items-center justify-center gap-8 pt-2">
-            <div className="cursor-pointer flex-shrink-0" onClick={onLockerClick}>
-              <BookMockup size="normal" />
+        {/* COMPANION INTERLINK: OTC ED TREATMENTS */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Stethoscope className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Consumer Safety &amp; Options</span>
             </div>
-
-            <div className="space-y-4 max-w-md text-left">
-              <div className="text-xs font-bold text-[#dfc58b] uppercase tracking-wider">
-                Inside the guide, you’ll discover:
-              </div>
-              <ul className="space-y-2.5 text-xs sm:text-sm text-[#dedad2]">
-                <li className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
-                  <span>The morning habits that help you start the day with more energy.</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
-                  <span>Practical breathing techniques to release unnecessary pelvic tension.</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
-                  <span>Foods and everyday nutrition habits that support cardiovascular health.</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
-                  <span>Ways to improve sleep, manage stress, and support healthy hormone function.</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#c5a059] flex-shrink-0 mt-0.5" />
-                  <span>Simple lifestyle changes that can help you build confidence and endurance.</span>
-                </li>
-              </ul>
-
-              <a
-                href="javascript:void(0);"
-                onClick={onLockerClick}
-                className="inline-flex items-center justify-center gap-2 w-full py-3.5 px-6 rounded-xl bg-[#c5a059] text-black font-extrabold text-xs uppercase tracking-wider hover:brightness-110 transition-all no-underline shadow-lg cursor-pointer"
-              >
-                <span>UNLOCK THE FULL GUIDE ON OUR HOMEPAGE</span>
-                <ArrowUpRight className="w-4 h-4" />
-              </a>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              Over-the-Counter ED Treatments: What Works, What’s Dangerous &amp; What’s Hype
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Review clinical evidence on Eroxon gel, L-Citrulline, Panax ginseng, hidden-drug pill hazards, and mechanical pumps.
             </div>
           </div>
-
-          <p className="text-[11px] text-[#71737e] text-center italic pt-2">
-            Educational disclaimer: This article is for general informational purposes only and does not constitute medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional regarding persistent erectile difficulties or cardiovascular symptoms.
-          </p>
+          <Link
+            to="/blog/over-the-counter-erectile-dysfunction-treatments-guide"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read OTC ED Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
         </div>
+
+        {/* COMPANION INTERLINK: NATURAL SUPPLEMENTS FOR ED */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Evidence-Based Botanicals &amp; Vitamins</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Best Natural Supplements for Erectile Dysfunction: Herbs, Minerals &amp; Vitamins
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Learn which studied natural compounds (L-Citrulline, Panax ginseng, Vitamin D3) complement daily lifestyle repair.
+            </div>
+          </div>
+          <Link
+            to="/blog/best-natural-supplements-erectile-dysfunction-guide"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read Supplements Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        {/* UNLOCK THE COMPLETE NATURAL RESTORATION BLUEPRINT */}
+        <FeaturedBookPromo
+          variant="full"
+          kicker="FEATURED BOOK · BY MICHAEL MANNING"
+          headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+          description="Spotting the early warning signs is only the beginning. Inside Michael Manning's E.D. Elixir, you'll discover practical natural protocols designed to support healthy circulation, stronger erections, and lasting bedroom confidence."
+          ctaLabel="GET E.D. ELIXIR NOW"
+        />
+        <p className="text-[11px] text-[#71737e] text-center italic pt-2">
+          Educational disclaimer: This article is for general informational purposes only and does not constitute medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional regarding persistent erectile difficulties or cardiovascular symptoms.
+        </p>
       </section>
     </div>
   );

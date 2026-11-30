@@ -13,7 +13,7 @@ import {
   ArrowUpRight,
   BookOpen
 } from 'lucide-react';
-import BookMockup from '../BookMockup';
+import FeaturedBookPromo from '../FeaturedBookPromo';
 
 export default function ArticleStamina({ post, onLockerClick }) {
   const [activeFaq, setActiveFaq] = useState(null);
@@ -411,38 +411,13 @@ export default function ArticleStamina({ post, onLockerClick }) {
       </section>
 
       {/* BOTTOM CONVERSION CARD */}
-      <div className="mt-16 p-8 sm:p-10 rounded-3xl bg-gradient-to-b from-[#181a28] via-[#141622] to-[#0e1018] border border-[#c5a059]/50 shadow-2xl text-center relative overflow-hidden">
-        <div className="max-w-2xl mx-auto space-y-6 relative z-10">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1f2334] border border-[#c5a059]/50 text-[#dfc58b] text-xs font-semibold tracking-wider uppercase">
-            <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
-            <span>FREE COMPREHENSIVE COMPANION GUIDE</span>
-          </div>
-
-          <h3 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-[#fbf9f4] leading-tight">
-            Ready to Master Your Sexual Stamina?
-          </h3>
-
-          <p className="text-sm sm:text-base text-[#cbc7be] font-light leading-relaxed">
-            Get the full 68-page digital edition of <strong>"The Art of Stamina"</strong> with step-by-step illustrations, audio pacing drills, and complete pelvic floor workout protocols.
-          </p>
-
-          <div className="my-6 flex justify-center cursor-pointer" onClick={onLockerClick}>
-            <a href="javascript:void(0);" onClick={onLockerClick} className="no-underline">
-              <BookMockup size="normal" />
-            </a>
-          </div>
-
-          <div className="max-w-md mx-auto space-y-3">
-            <a
-              href="javascript:void(0);"
-              onClick={onLockerClick}
-              className="w-full py-4 px-6 rounded-xl text-base font-extrabold tracking-wider uppercase text-[#0b0c10] bg-gradient-to-r from-[#dfc58b] via-[#c5a059] to-[#b38e47] hover:brightness-110 active:scale-[0.99] transition-all shadow-[0_8px_30px_rgba(197,160,89,0.35)] flex items-center justify-center gap-3 cursor-pointer no-underline"
-            >
-              <span>GET FREE BOOK NOW</span>
-            </a>
-          </div>
-        </div>
-      </div>
+      <FeaturedBookPromo
+        variant="full"
+        kicker="FEATURED BOOK · BY MICHAEL MANNING"
+        headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+        description="Ready to pair stamina awareness with stronger vascular performance? Access Michael Manning's E.D. Elixir to support healthy blood flow, firmness, and bedroom confidence."
+        ctaLabel="GET E.D. ELIXIR NOW"
+      />
 
     </div>
   );

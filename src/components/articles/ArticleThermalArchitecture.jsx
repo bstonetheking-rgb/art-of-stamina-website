@@ -31,7 +31,7 @@ import {
   BrainCircuit,
   Waves
 } from 'lucide-react';
-import BookMockup from '../BookMockup';
+import FeaturedBookPromo from '../FeaturedBookPromo';
 
 export default function ArticleThermalArchitecture({ post, onLockerClick }) {
   // Accordion FAQ state
@@ -1008,54 +1008,15 @@ export default function ArticleThermalArchitecture({ post, onLockerClick }) {
         </div>
 
         {/* MASTER BRIDGE TO THE EBOOK */}
-        <div className="mt-8 p-6 sm:p-8 rounded-2xl bg-[#141624] border-2 border-[#c5a059]/50 shadow-2xl space-y-6">
-          <div className="text-center max-w-xl mx-auto space-y-3">
-            <span className="text-[11px] font-mono text-[#dfc58b] uppercase tracking-widest font-bold">
-              THE COMPLETE ART OF STAMINA SYSTEM
-            </span>
-            <h3 className="font-serif font-bold text-2xl sm:text-3xl text-white">
-              Unlock the Full Stamina Mastery Manual
-            </h3>
-            <p className="text-xs sm:text-sm text-[#8e909a] leading-relaxed">
-              Thermal conditioning is merely one facet of autonomic self-mastery. In the comprehensive 68-page <strong>Stamina Mastery Manual</strong>, you will discover clinical pelvic drills, respiratory pacing sequences, and autonomic down-regulation protocols designed for permanent bedroom confidence.
-            </p>
-          </div>
-
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-2">
-            <div className="cursor-pointer" onClick={onLockerClick}>
-              <BookMockup size="compact" />
-            </div>
-
-            <div className="space-y-4 max-w-sm text-center sm:text-left">
-              <div className="space-y-2 text-xs text-[#a4a7b5]">
-                <div className="flex items-center gap-2 justify-center sm:justify-start text-[#fbf9f4]">
-                  <CheckCircle2 className="w-4 h-4 text-[#c5a059]" />
-                  <span>Reverse Kegel Pacing &amp; Biofeedback Protocols</span>
-                </div>
-                <div className="flex items-center gap-2 justify-center sm:justify-start text-[#fbf9f4]">
-                  <CheckCircle2 className="w-4 h-4 text-[#c5a059]" />
-                  <span>The 1–10 Arousal Scale Mastery Chart</span>
-                </div>
-                <div className="flex items-center gap-2 justify-center sm:justify-start text-[#fbf9f4]">
-                  <CheckCircle2 className="w-4 h-4 text-[#c5a059]" />
-                  <span>Neurovascular Endothelial Restoration Guide</span>
-                </div>
-              </div>
-
-              <a
-                href="javascript:void(0);"
-                onClick={onLockerClick}
-                className="inline-flex items-center justify-center gap-2 w-full py-3.5 px-6 rounded-xl bg-[#c5a059] text-black font-extrabold text-xs uppercase tracking-wider hover:brightness-110 transition-all no-underline shadow-lg cursor-pointer"
-              >
-                <span>DOWNLOAD FREE MASTERY MANUAL (PDF)</span>
-                <ArrowUpRight className="w-4 h-4" />
-              </a>
-            </div>
-          </div>
-
-          <div className="text-[11px] text-[#71737e] text-center italic pt-2">
-            Educational disclaimer: This article is for general informational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Thermal conditioning carries risks, particularly for people with cardiovascular or other medical conditions. Seek professional advice before attempting intense heat or cold exposure.
-          </div>
+        <FeaturedBookPromo
+          variant="compact"
+          kicker="FEATURED BOOK · BY MICHAEL MANNING"
+          headline="E.D. Elixir: The Fast, Proven & All-Natural Fix for Erectile Dysfunction"
+          description="Thermal conditioning pairs powerfully with natural vascular support. Explore Michael Manning's E.D. Elixir to support endothelial blood flow, calm nervous-system responses, and dependable performance."
+          ctaLabel="GET E.D. ELIXIR NOW"
+        />
+        <div className="text-[11px] text-[#71737e] text-center italic pt-2">
+          Educational disclaimer: This article is for general informational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Thermal conditioning carries risks, particularly for people with cardiovascular or other medical conditions. Seek professional advice before attempting intense heat or cold exposure.
         </div>
       </section>
 
