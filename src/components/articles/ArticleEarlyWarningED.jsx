@@ -1280,6 +1280,52 @@ export default function ArticleEarlyWarningED({ post }) {
           </Link>
         </div>
 
+        {/* COMPANION INTERLINK: COMPLETE GUIDE TO ED PILLS */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Stethoscope className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Medication Types, Dosages &amp; Natural Options</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Complete Guide to Erectile Dysfunction Pills: Types, Dosages, Real Side Effects &amp; Alternatives
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Compare Sildenafil, Tadalafil, Vardenafil, and Avanafil dosages, why pills fail, and generic safety rules.
+            </div>
+          </div>
+          <Link
+            to="/blog/complete-guide-erectile-dysfunction-pills-types-dosages-side-effects-natural-alternatives"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read ED Pills Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        {/* COMPANION INTERLINK: ICD-10 CODES GUIDE */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Stethoscope className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Medical Records &amp; Insurance</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Complete Guide to Erectile Dysfunction ICD-10 Codes: N52.9, N52.01 &amp; F52.21
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Understand what your diagnosis code means on clinic paperwork and what to expect from insurance coverage.
+            </div>
+          </div>
+          <Link
+            to="/blog/complete-guide-erectile-dysfunction-icd-10-codes-diagnosis-insurance"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read ICD-10 Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
         {/* UNLOCK THE COMPLETE NATURAL RESTORATION BLUEPRINT */}
         <FeaturedBookPromo
           variant="full"

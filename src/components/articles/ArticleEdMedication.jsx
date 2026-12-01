@@ -402,6 +402,29 @@ export default function ArticleEdMedication({ post }) {
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
+
+        {/* INTERLINK: COMPLETE GUIDE TO ED PILLS */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-xs text-[#dfc58b] font-semibold flex items-center gap-1.5">
+              <Pill className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Dosages, Generics &amp; Natural Options</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Complete Guide to Erectile Dysfunction Pills: Types, Dosages &amp; Real Side Effects
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Detailed tablet strengths, onset timing, meal interactions, and an honest breakdown of natural alternatives.
+            </div>
+          </div>
+          <Link
+            to="/blog/complete-guide-erectile-dysfunction-pills-types-dosages-side-effects-natural-alternatives"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline whitespace-nowrap"
+          >
+            <span>Read ED Pills Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
       </section>
 
       {/* CHAPTER 3: SIDE EFFECTS & SERIOUS RISKS */}
@@ -867,6 +890,52 @@ export default function ArticleEdMedication({ post }) {
               <ArrowUpRight className="w-3.5 h-3.5" />
             </Link>
           </div>
+        </div>
+
+        {/* INTERLINK: ICD-10 CODES GUIDE */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-xs text-[#dfc58b] font-semibold flex items-center gap-1.5">
+              <Stethoscope className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Diagnosis Codes &amp; Drug-Induced ED (N52.2)</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Complete Guide to Erectile Dysfunction ICD-10 Codes: Meaning &amp; Insurance View
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Decode N52.2 drug-induced ED, N52.9, and F52.21 on medical records—plus prescription coverage and privacy questions.
+            </div>
+          </div>
+          <Link
+            to="/blog/complete-guide-erectile-dysfunction-icd-10-codes-diagnosis-insurance"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline whitespace-nowrap"
+          >
+            <span>Read ICD-10 Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        {/* INTERLINK: CANNABIS & PDE5 INTERACTIONS */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-xs text-[#dfc58b] font-semibold flex items-center gap-1.5">
+              <Pill className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Cannabis &amp; ED Pill Interactions</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              Does Smoking Weed Cause Erectile Dysfunction? Science &amp; Mixing Risks With PDE5 Pills
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Explore how THC affects blood pressure alongside Viagra or Cialis, smoke oxygen impact, and recovery steps.
+            </div>
+          </div>
+          <Link
+            to="/blog/does-smoking-weed-cause-erectile-dysfunction-science-weed-dick"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline whitespace-nowrap"
+          >
+            <span>Read Cannabis ED Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
         </div>
       </section>
 

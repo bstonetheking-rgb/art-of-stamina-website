@@ -112,7 +112,133 @@ import edTestsNptImg from '../assets/images/ed_tests_npt_sleep_1796054980365.jpg
 import edTestsBloodImg from '../assets/images/ed_tests_blood_panel_1796054980752.jpg';
 import edTestsDopplerImg from '../assets/images/ed_tests_doppler_clinical_1796054980990.jpg';
 
+// Asset paths for Complete Guide to Erectile Dysfunction Pills article
+import edPillsHeroImg from '../assets/images/ed_pills_hero_1796122028338.jpg';
+import edPillsDosageImg from '../assets/images/ed_pills_dosage_comparison_1796122028595.jpg';
+import edPillsCgmpImg from '../assets/images/ed_pills_cgmp_mechanism_1796122028972.jpg';
+import edPillsNaturalImg from '../assets/images/ed_pills_natural_foundations_1796122029164.jpg';
+
+// Asset paths for Complete Guide to Erectile Dysfunction ICD-10 Codes article
+import edIcd10HeroImg from '../assets/images/ed_icd10_hero_1796126707107.jpg';
+import edIcd10FamiliesImg from '../assets/images/ed_icd10_families_split_1796126706038.jpg';
+import edIcd10VascularImg from '../assets/images/ed_icd10_vascular_codes_1796126706880.jpg';
+
+// Asset paths for Cannabis & Erectile Dysfunction article
+import weedEdHeroImg from '../assets/images/weed_ed_hero_1796130767850.jpg';
+import weedEdPathwayImg from '../assets/images/weed_ed_endocannabinoid_pathway_1796130768413.jpg';
+import weedEdVascularImg from '../assets/images/weed_ed_vascular_oxygen_1796130768680.jpg';
+import weedEdRecoveryImg from '../assets/images/weed_ed_clarity_recovery_1796130770054.jpg';
+
 export const BLOG_POSTS = [
+  {
+    id: "does-smoking-weed-cause-erectile-dysfunction-science-weed-dick",
+    slug: "does-smoking-weed-cause-erectile-dysfunction-science-weed-dick",
+    title: "Does Smoking Weed Cause Erectile Dysfunction? The Science, The Myth of \"Weed Dick,\" and What Really Happens in Your Body",
+    fullTitle: "Does Smoking Weed Cause Erectile Dysfunction? The Science, The Myth of \"Weed Dick,\" and What Really Happens in Your Body",
+    subtitle: "How THC, the endocannabinoid system, smoke carbon monoxide, edibles, performance anxiety, and sleep interact with nitric oxide, male hormones, and erection reliability.",
+    publishedDate: "December 2026",
+    readTime: "16 min read",
+    category: "Vascular & Clinical Health",
+    targetKeywords: "does smoking weed cause erectile dysfunction, weed dick, marijuana erectile dysfunction, THC and blood flow, cannabis testosterone prolactin, vaping weed ED, edibles sexual performance",
+    author: {
+      name: "Art of Stamina Clinical Health Lab",
+      role: "Neurobiology, Vascular Health & Men's Wellness",
+      avatar: "THCW"
+    },
+    heroImage: weedEdHeroImg,
+    heroImageAlt: "Unlabelled amber botanical vessel with dried hemp leaves, fountain pen, and linen notebook on dark obsidian desk",
+    images: {
+      hero: weedEdHeroImg,
+      pathway: weedEdPathwayImg,
+      vascular: weedEdVascularImg,
+      recovery: weedEdRecoveryImg,
+    },
+    toc: [
+      { id: "weed-intro", title: "Introduction: The Great Bedroom Paradox" },
+      { id: "weed-ch1", title: "1. Does Smoking Weed Cause ED? The Short Answer" },
+      { id: "weed-ch2", title: "2. How THC Interacts With Your Sexual Response" },
+      { id: "weed-ch3", title: "3. Smoking, Vaping & Edibles — Blood Flow vs. Smoke" },
+      { id: "weed-ch4", title: "4. Weed, Testosterone, Prolactin & Dopamine" },
+      { id: "weed-ch5", title: "5. Anxiety, Paranoia & Spectatoring Pressure" },
+      { id: "weed-ch6", title: "6. Weed and Stamina — Delayed vs. Fast Climax" },
+      { id: "weed-ch7", title: "7. How to Recover From Weed-Related ED (6 Steps)" },
+      { id: "weed-ch8", title: "8. When Should You See a Doctor?" },
+      { id: "weed-faq", title: "9. Frequently Asked Questions" },
+      { id: "weed-conclusion", title: "Conclusion: Unclouded Confidence" },
+    ],
+  },
+  {
+    id: "complete-guide-erectile-dysfunction-icd-10-codes-diagnosis-insurance",
+    slug: "complete-guide-erectile-dysfunction-icd-10-codes-diagnosis-insurance",
+    title: "The Complete Guide to Erectile Dysfunction ICD-10 Codes: What Your Diagnosis Code Means and How Insurance Views It",
+    fullTitle: "The Complete Guide to Erectile Dysfunction ICD-10 Codes: What Your Diagnosis Code Means and How Insurance Views It",
+    subtitle: "Decode N52.9, N52.01, N52.02, N52.2, and F52.21 on your medical summary—understand physical vs. psychogenic classifications, insurance billing coverage, privacy rules, and practical next steps.",
+    publishedDate: "December 2026",
+    readTime: "15 min read",
+    category: "Vascular & Clinical Health",
+    targetKeywords: "erectile dysfunction ICD-10, N52.9 erectile dysfunction, F52.21 psychogenic ED, N52.01 arterial insufficiency, ED insurance coverage, ICD-10-CM ED codes, medical record privacy ED",
+    author: {
+      name: "Art of Stamina Clinical Health Lab",
+      role: "Clinical Coding, Diagnostics & Men's Health",
+      avatar: "ICD"
+    },
+    heroImage: edIcd10HeroImg,
+    heroImageAlt: "Charcoal clinical binder, matte black fountain pen, and brass spectacles on dark obsidian consultation desk",
+    images: {
+      hero: edIcd10HeroImg,
+      familiesSplit: edIcd10FamiliesImg,
+      vascularCodes: edIcd10VascularImg,
+      clinicalReview: edMedSafetyImg,
+    },
+    toc: [
+      { id: "icd-intro", title: "Introduction: The Mysterious Code on Your Bill" },
+      { id: "icd-ch1", title: "1. What Is an ICD-10 Code?" },
+      { id: "icd-ch2", title: "2. The Two Major ED Code Families (N52 vs. F52)" },
+      { id: "icd-ch3", title: "3. Main Physical & Clinical ED Codes (N52)" },
+      { id: "icd-ch4", title: "4. F52.21 — Psychogenic Erectile Dysfunction" },
+      { id: "icd-ch5", title: "5. Does Your Code Mean Insurance Will Pay?" },
+      { id: "icd-ch6", title: "6. Next Steps Based on Your Diagnosis Code" },
+      { id: "icd-faq", title: "7. Frequently Asked Questions" },
+      { id: "icd-conclusion", title: "Conclusion: You Are More Than a Billing Code" },
+    ],
+  },
+  {
+    id: "complete-guide-erectile-dysfunction-pills-types-dosages-side-effects-natural-alternatives",
+    slug: "complete-guide-erectile-dysfunction-pills-types-dosages-side-effects-natural-alternatives",
+    title: "The Complete Guide to Erectile Dysfunction Pills: Types, Dosages, Real Side Effects, and Natural Alternatives",
+    fullTitle: "The Complete Guide to Erectile Dysfunction Pills: Types, Dosages, Real Side Effects, and Natural Alternatives",
+    subtitle: "Compare Sildenafil (Viagra), Tadalafil (Cialis), Vardenafil (Levitra), and Avanafil (Stendra)—dosages, onset windows, why pills sometimes fail, real safety red flags, generics, and natural alternatives.",
+    publishedDate: "December 2026",
+    readTime: "17 min read",
+    category: "Vascular & Clinical Health",
+    targetKeywords: "erectile dysfunction pills, Viagra vs Cialis, Sildenafil dosage 25mg 50mg 100mg, Tadalafil daily vs on-demand, ED pill side effects, natural ED pills, generic ED medication",
+    author: {
+      name: "Art of Stamina Clinical Health Lab",
+      role: "Vascular Pharmacology & Men's Health",
+      avatar: "PILL"
+    },
+    heroImage: edPillsHeroImg,
+    heroImageAlt: "Minimalist amber apothecary bottle and crystal glass on dark slate nightstand",
+    images: {
+      hero: edPillsHeroImg,
+      dosageComparison: edPillsDosageImg,
+      cgmpMechanism: edPillsCgmpImg,
+      naturalFoundations: edPillsNaturalImg,
+    },
+    toc: [
+      { id: "pills-intro", title: "Introduction: The Little Tablet in Every Nightstand" },
+      { id: "pills-ch1", title: "1. The Four Main Categories of ED Pills" },
+      { id: "pills-ch2", title: "2. The Big Four Prescription Pills Compared" },
+      { id: "pills-ch3", title: "3. How ED Pills Work Inside Your Body" },
+      { id: "pills-ch4", title: "4. Five Reasons ED Pills Sometimes Fail" },
+      { id: "pills-ch5", title: "5. Side Effects & Safety Red Flags" },
+      { id: "pills-ch6", title: "6. Are There Real Natural ED Pills?" },
+      { id: "pills-ch7", title: "7. Generic ED Pills vs. Brand Names" },
+      { id: "pills-ch8", title: "8. Reducing Psychological Dependence" },
+      { id: "pills-faq", title: "9. Frequently Asked Questions" },
+      { id: "pills-conclusion", title: "Conclusion & Next Steps" },
+    ],
+  },
   {
     id: "complete-guide-erectile-dysfunction-tests-home-lab-root-cause",
     slug: "complete-guide-erectile-dysfunction-tests-home-lab-root-cause",

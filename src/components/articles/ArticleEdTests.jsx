@@ -857,6 +857,52 @@ export default function ArticleEdTests({ post }) {
             </Link>
           </div>
         </div>
+
+        {/* INTERLINK: COMPLETE GUIDE TO ED PILLS */}
+        <div className="my-4 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-xs text-[#dfc58b] font-semibold flex items-center gap-1.5">
+              <Pill className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Dosages, Side Effects &amp; Alternatives</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Complete Guide to Erectile Dysfunction Pills: Types, Dosages &amp; Natural Options
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Compare 25mg–100mg Sildenafil, daily vs. on-demand Tadalafil, generic bioequivalence, and why pills sometimes fail.
+            </div>
+          </div>
+          <Link
+            to="/blog/complete-guide-erectile-dysfunction-pills-types-dosages-side-effects-natural-alternatives"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline whitespace-nowrap"
+          >
+            <span>Read ED Pills Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        {/* INTERLINK: ICD-10 CODES GUIDE */}
+        <div className="my-4 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-xs text-[#dfc58b] font-semibold flex items-center gap-1.5">
+              <ClipboardCheck className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Medical Summaries &amp; Insurance Coding</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Complete Guide to Erectile Dysfunction ICD-10 Codes: N52.9, N52.01 &amp; F52.21
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Decode what your lab and consultation diagnosis code means—and how insurance reviews treatments and testing.
+            </div>
+          </div>
+          <Link
+            to="/blog/complete-guide-erectile-dysfunction-icd-10-codes-diagnosis-insurance"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline whitespace-nowrap"
+          >
+            <span>Read ICD-10 Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
       </section>
 
       {/* CHAPTER 8: FAQ */}

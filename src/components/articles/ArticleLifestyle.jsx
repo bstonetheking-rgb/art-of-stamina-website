@@ -702,6 +702,29 @@ export default function ArticleLifestyle({ post }) {
           </Link>
         </div>
 
+        {/* COMPANION INTERLINK: WEED & ED SCIENCE */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <ShieldCheck className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Substances, Sleep &amp; Circulation</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              Does Smoking Weed Cause Erectile Dysfunction? The Science of Cannabis &amp; ED
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Compare smoking, vaping, and edibles—plus carbon monoxide, anxiety, sleep disruption, and recovery steps.
+            </div>
+          </div>
+          <Link
+            to="/blog/does-smoking-weed-cause-erectile-dysfunction-science-weed-dick"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read Cannabis ED Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
         {/* READY TO TAKE TRAINING FURTHER CTA */}
         <FeaturedBookPromo
           variant="compact"

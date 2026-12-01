@@ -40,6 +40,9 @@ import ArticleOtcEdTreatments from '../components/articles/ArticleOtcEdTreatment
 import ArticleNaturalSupplementsED from '../components/articles/ArticleNaturalSupplementsED';
 import ArticleEdMedication from '../components/articles/ArticleEdMedication';
 import ArticleEdTests from '../components/articles/ArticleEdTests';
+import ArticleEdPills from '../components/articles/ArticleEdPills';
+import ArticleEdIcd10 from '../components/articles/ArticleEdIcd10';
+import ArticleWeedEd from '../components/articles/ArticleWeedEd';
 import FeaturedBookPromo from '../components/FeaturedBookPromo';
 
 export default function BlogPostPage() {
@@ -444,7 +447,13 @@ export default function BlogPostPage() {
           <article className="lg:col-span-8 space-y-12">
             
             {/* Conditional Rendering of Specific Full Article */}
-            {post.id === 'complete-guide-erectile-dysfunction-tests-home-lab-root-cause' ? (
+            {post.id === 'does-smoking-weed-cause-erectile-dysfunction-science-weed-dick' ? (
+              <ArticleWeedEd post={post} />
+            ) : post.id === 'complete-guide-erectile-dysfunction-icd-10-codes-diagnosis-insurance' ? (
+              <ArticleEdIcd10 post={post} />
+            ) : post.id === 'complete-guide-erectile-dysfunction-pills-types-dosages-side-effects-natural-alternatives' ? (
+              <ArticleEdPills post={post} />
+            ) : post.id === 'complete-guide-erectile-dysfunction-tests-home-lab-root-cause' ? (
               <ArticleEdTests post={post} />
             ) : post.id === 'erectile-dysfunction-medication-how-it-works-types-risks-wean-off' ? (
               <ArticleEdMedication post={post} />
