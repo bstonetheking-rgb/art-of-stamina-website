@@ -129,7 +129,50 @@ import weedEdPathwayImg from '../assets/images/weed_ed_endocannabinoid_pathway_1
 import weedEdVascularImg from '../assets/images/weed_ed_vascular_oxygen_1796130768680.jpg';
 import weedEdRecoveryImg from '../assets/images/weed_ed_clarity_recovery_1796130770054.jpg';
 
+// Asset paths for Best Erectile Dysfunction Treatments Ranked article
+import edTreatmentsHeroImg from '../assets/images/ed_treatments_ranked_hero_1797177146152.jpg';
+import edTreatmentsLifestyleImg from '../assets/images/ed_treatments_lifestyle_vascular_1797177147316.jpg';
+import edTreatmentsShockwaveImg from '../assets/images/ed_treatments_shockwave_acoustic_1797177147561.jpg';
+import edTreatmentsClinicalImg from '../assets/images/ed_treatments_clinical_spectrum_1797177146903.jpg';
+
 export const BLOG_POSTS = [
+  {
+    id: "best-erectile-dysfunction-treatments-ranked-natural-to-medical",
+    slug: "best-erectile-dysfunction-treatments-ranked-natural-to-medical",
+    title: "The Best Erectile Dysfunction Treatments Ranked: From Natural Fixes to Modern Medicine (What Actually Works)",
+    fullTitle: "The Best Erectile Dysfunction Treatments Ranked: From Natural Fixes to Modern Medicine (What Actually Works)",
+    subtitle: "Compare every major ED treatment category—cardiovascular lifestyle habits, pelvic floor therapy, low-intensity shockwave evidence, Viagra & Cialis, sex therapy, injections, vacuum devices, and implants.",
+    publishedDate: "December 2026",
+    readTime: "16 min read",
+    category: "Vascular & Clinical Health",
+    targetKeywords: "best erectile dysfunction treatment, top ED treatments, most effective treatment for erectile dysfunction, permanent cure for ED, best natural treatment for erectile dysfunction, how to treat ED effectively, erectile dysfunction solutions",
+    author: {
+      name: "Art of Stamina Clinical Health Lab",
+      role: "Integrative Urology & Men's Health",
+      avatar: "TXRX"
+    },
+    heroImage: edTreatmentsHeroImg,
+    heroImageAlt: "Crimson beets, ceramic mortar with fresh herbs, brushed brass stethoscope, unlabelled amber bottle, and reference book on dark slate desk",
+    images: {
+      hero: edTreatmentsHeroImg,
+      lifestyleVascular: edTreatmentsLifestyleImg,
+      shockwaveAcoustic: edTreatmentsShockwaveImg,
+      clinicalSpectrum: edTreatmentsClinicalImg,
+    },
+    toc: [
+      { id: "trt-intro", title: "Introduction: The Million-Dollar Question" },
+      { id: "trt-ch1", title: "1. Five Categories of ED Treatment" },
+      { id: "trt-ch2", title: "2. Lifestyle Changes — Long-Term Foundation" },
+      { id: "trt-ch3", title: "3. Pelvic Floor Physical Therapy" },
+      { id: "trt-ch4", title: "4. Shockwave Therapy (Li-ESWT) Evidence" },
+      { id: "trt-ch5", title: "5. Prescription Oral Pills (PDE5 Inhibitors)" },
+      { id: "trt-ch6", title: "6. Performance Anxiety & Psychological Care" },
+      { id: "trt-ch7", title: "7. Advanced Care: Injections, Pumps & Implants" },
+      { id: "trt-ch8", title: "8. Matching Treatments to Your Situation" },
+      { id: "trt-faq", title: "9. Frequently Asked Questions" },
+      { id: "trt-conclusion", title: "Conclusion & Next Steps" },
+    ],
+  },
   {
     id: "does-smoking-weed-cause-erectile-dysfunction-science-weed-dick",
     slug: "does-smoking-weed-cause-erectile-dysfunction-science-weed-dick",

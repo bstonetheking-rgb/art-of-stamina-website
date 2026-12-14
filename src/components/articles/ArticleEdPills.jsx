@@ -901,6 +901,29 @@ export default function ArticleEdPills({ post }) {
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
+
+        {/* INTERLINK: ED TREATMENTS RANKED */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-xs text-[#dfc58b] font-semibold flex items-center gap-1.5">
+              <HeartPulse className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Comparing All Treatment Tiers</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              The Best Erectile Dysfunction Treatments Ranked: Natural Fixes to Modern Medicine
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              See how oral pills stack up against lifestyle repair, pelvic therapy, shockwave evidence, injections, and implants.
+            </div>
+          </div>
+          <Link
+            to="/blog/best-erectile-dysfunction-treatments-ranked-natural-to-medical"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline whitespace-nowrap"
+          >
+            <span>Read Treatments Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
       </section>
 
       {/* CHAPTER 9: FAQ */}

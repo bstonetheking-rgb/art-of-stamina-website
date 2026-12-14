@@ -43,6 +43,7 @@ import ArticleEdTests from '../components/articles/ArticleEdTests';
 import ArticleEdPills from '../components/articles/ArticleEdPills';
 import ArticleEdIcd10 from '../components/articles/ArticleEdIcd10';
 import ArticleWeedEd from '../components/articles/ArticleWeedEd';
+import ArticleEdTreatmentsRanked from '../components/articles/ArticleEdTreatmentsRanked';
 import FeaturedBookPromo from '../components/FeaturedBookPromo';
 
 export default function BlogPostPage() {
@@ -447,7 +448,9 @@ export default function BlogPostPage() {
           <article className="lg:col-span-8 space-y-12">
             
             {/* Conditional Rendering of Specific Full Article */}
-            {post.id === 'does-smoking-weed-cause-erectile-dysfunction-science-weed-dick' ? (
+            {post.id === 'best-erectile-dysfunction-treatments-ranked-natural-to-medical' ? (
+              <ArticleEdTreatmentsRanked post={post} />
+            ) : post.id === 'does-smoking-weed-cause-erectile-dysfunction-science-weed-dick' ? (
               <ArticleWeedEd post={post} />
             ) : post.id === 'complete-guide-erectile-dysfunction-icd-10-codes-diagnosis-insurance' ? (
               <ArticleEdIcd10 post={post} />
