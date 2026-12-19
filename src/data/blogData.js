@@ -147,7 +147,50 @@ import edHomeNptSleepImg from '../assets/images/ed_home_npt_sleep_1797682882877.
 import edHomeHormonePanelImg from '../assets/images/ed_home_hormone_panel_1797682883125.jpg';
 import edHomeDiaryDoctorImg from '../assets/images/ed_home_diary_doctor_1797682882143.jpg';
 
+// Asset paths for Early Signs and Symptoms of ED (Subtle Clues) article
+import edSubtleCluesHeroImg from '../assets/images/ed_subtle_clues_hero_1797684539106.jpg';
+import edSubtleSleepPatternsImg from '../assets/images/ed_subtle_sleep_patterns_1797684538582.jpg';
+import edSubtleHeartVascularImg from '../assets/images/ed_subtle_heart_vascular_1797684540541.jpg';
+import edSubtleDailyVitalityImg from '../assets/images/ed_subtle_daily_vitality_1797684539515.jpg';
+
 export const BLOG_POSTS = [
+  {
+    id: "early-signs-and-symptoms-of-erectile-dysfunction-subtle-clues",
+    slug: "early-signs-and-symptoms-of-erectile-dysfunction-subtle-clues",
+    title: "Early Signs and Symptoms of Erectile Dysfunction: The Subtle Clues Your Body May Be Sending",
+    fullTitle: "Early Signs and Symptoms of Erectile Dysfunction: The Subtle Clues Your Body May Be Sending",
+    subtitle: "Learn to recognise subtle early clues—changes in spontaneous response, morning erections, firmness, and pelvic health—plus how ED links to cardiovascular wellbeing and sensible daily habits.",
+    publishedDate: "December 2026",
+    readTime: "14 min read",
+    category: "Vascular & Clinical Health",
+    targetKeywords: "early sign symptom erectile dysfunction, early signs of ED, first symptoms of erectile dysfunction, warning signs of erectile dysfunction, subtle signs of ED, early stages of erectile dysfunction, how to catch ED early",
+    author: {
+      name: "Art of Stamina Clinical Health Lab",
+      role: "Integrative Urology & Men's Health",
+      avatar: "SIGN"
+    },
+    heroImage: edSubtleCluesHeroImg,
+    heroImageAlt: "Antique brushed brass pocket compass, dark glass hourglass with bronze sand, and clear glass of water on dark slate in golden morning light",
+    images: {
+      hero: edSubtleCluesHeroImg,
+      sleepPatterns: edSubtleSleepPatternsImg,
+      heartVascular: edSubtleHeartVascularImg,
+      dailyVitality: edSubtleDailyVitalityImg,
+    },
+    toc: [
+      { id: "sc-intro", title: "Introduction: Recognising Early Signs" },
+      { id: "sc-ch1", title: "1. How ED Can Develop Over Time" },
+      { id: "sc-ch2", title: "2. Spontaneous Erectile Response" },
+      { id: "sc-ch3", title: "3. Changes in Morning Erections" },
+      { id: "sc-ch4", title: "4. Difficulty Maintaining Firmness" },
+      { id: "sc-ch5", title: "5. Changes in Erection Quality" },
+      { id: "sc-ch6", title: "6. Sexual & Pelvic Health Clues" },
+      { id: "sc-ch7", title: "7. Links With Heart Health" },
+      { id: "sc-ch8", title: "8. Practical Steps for General Health" },
+      { id: "sc-faq", title: "9. Frequently Asked Questions" },
+      { id: "sc-conclusion", title: "Conclusion & Next Steps" },
+    ],
+  },
   {
     id: "how-to-test-for-erectile-dysfunction-at-home-step-by-step-guide",
     slug: "how-to-test-for-erectile-dysfunction-at-home-step-by-step-guide",

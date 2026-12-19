@@ -321,12 +321,19 @@ export default function ArticleEdHomeTestGuide({ post }) {
         </div>
 
         <p className="text-sm text-[#a4a7b5]">
-          For a deeper breakdown of gradual changes like reduced firmness or positional fade, explore our guide on{' '}
+          For a deeper breakdown of gradual changes like reduced firmness or positional fade, explore our guides on{' '}
           <Link
             to="/blog/early-warning-signs-erectile-dysfunction-natural-fixes"
             className="text-[#dfc58b] hover:underline font-medium"
           >
             early warning signs of erectile dysfunction
+          </Link>{' '}
+          and{' '}
+          <Link
+            to="/blog/early-signs-and-symptoms-of-erectile-dysfunction-subtle-clues"
+            className="text-[#dfc58b] hover:underline font-medium"
+          >
+            subtle early ED symptoms and heart health
           </Link>
           .
         </p>
