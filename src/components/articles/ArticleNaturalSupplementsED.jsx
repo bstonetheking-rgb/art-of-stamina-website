@@ -653,6 +653,29 @@ export default function ArticleNaturalSupplementsED({ post }) {
           </Link>
         </div>
 
+        {/* INTERLINK: PRACTICAL OTC SOLUTIONS GUIDE */}
+        <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-[10px] text-[#dfc58b] font-bold uppercase tracking-wider flex items-center gap-1">
+              <Pill className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Gels, Devices &amp; Circulation Foods</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              What Helps With Erectile Dysfunction Over the Counter? A Practical Guide
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Compare Eroxon gel, vacuum pumps, single-ingredient supplements, everyday foods, and non-prescription red flags.
+            </div>
+          </div>
+          <Link
+            to="/blog/what-helps-with-erectile-dysfunction-over-the-counter-practical-guide"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline"
+          >
+            <span>Read Practical Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
         {/* INTERLINK: PRESCRIPTION ED MEDICATIONS */}
         <div className="my-5 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
           <div className="space-y-0.5">

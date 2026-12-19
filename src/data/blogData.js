@@ -135,7 +135,49 @@ import edTreatmentsLifestyleImg from '../assets/images/ed_treatments_lifestyle_v
 import edTreatmentsShockwaveImg from '../assets/images/ed_treatments_shockwave_acoustic_1797177147561.jpg';
 import edTreatmentsClinicalImg from '../assets/images/ed_treatments_clinical_spectrum_1797177146903.jpg';
 
+// Asset paths for Practical Guide to Over-the-Counter ED Options article
+import otcPracticalHeroImg from '../assets/images/otc_practical_hero_1797680844398.jpg';
+import otcDevicesVsSpraysImg from '../assets/images/otc_devices_vs_sprays_1797680845190.jpg';
+import otcCirculationFoodsImg from '../assets/images/otc_circulation_foods_1797680846101.jpg';
+import otcSafetyHabitsImg from '../assets/images/otc_safety_habits_1797680846012.jpg';
+
 export const BLOG_POSTS = [
+  {
+    id: "what-helps-with-erectile-dysfunction-over-the-counter-practical-guide",
+    slug: "what-helps-with-erectile-dysfunction-over-the-counter-practical-guide",
+    title: "What Helps With Erectile Dysfunction Over the Counter? A Practical Guide to Gels, Supplements, Devices, and Natural Solutions",
+    fullTitle: "What Helps With Erectile Dysfunction Over the Counter? A Practical Guide to Gels, Supplements, Devices, and Natural Solutions",
+    subtitle: "Compare non-prescription ED options side by side—from FDA-authorized Eroxon gel and vacuum devices to L-citrulline, Panax ginseng, circulation foods, red-flag products to avoid, and daily vascular habits.",
+    publishedDate: "December 2026",
+    readTime: "15 min read",
+    category: "Vascular & Clinical Health",
+    targetKeywords: "what helps with erectile dysfunction over the counter, over the counter ED treatment, Eroxon gel, MED3000, natural supplements for erectile dysfunction, L-citrulline ED, Korean red ginseng, vacuum erection device, constriction ring, circulation foods",
+    author: {
+      name: "Art of Stamina Clinical Health Lab",
+      role: "Integrative Urology & Men's Health",
+      avatar: "OTC+"
+    },
+    heroImage: otcPracticalHeroImg,
+    heroImageAlt: "Unlabelled frosted glass gel pump, amber apothecary vial, fresh sliced beetroot and pomegranate, and brass stethoscope on dark charcoal slate",
+    images: {
+      hero: otcPracticalHeroImg,
+      devicesVsSprays: otcDevicesVsSpraysImg,
+      circulationFoods: otcCirculationFoodsImg,
+      safetyHabits: otcSafetyHabitsImg,
+    },
+    toc: [
+      { id: "otcp-intro", title: "Introduction: Finding the Right Solution" },
+      { id: "otcp-ch1", title: "1. Types of Over-the-Counter ED Support" },
+      { id: "otcp-ch2", title: "2. Topical Treatments & Gels (Eroxon)" },
+      { id: "otcp-ch3", title: "3. Physical Devices & Safety Rules" },
+      { id: "otcp-ch4", title: "4. Do OTC Supplements Actually Help?" },
+      { id: "otcp-ch5", title: "5. Everyday Foods for Blood Circulation" },
+      { id: "otcp-ch6", title: "6. Red-Flag Products to Avoid" },
+      { id: "otcp-ch7", title: "7. Natural Lifestyle Changes" },
+      { id: "otcp-faq", title: "8. Frequently Asked Questions" },
+      { id: "otcp-conclusion", title: "Conclusion & Next Steps" },
+    ],
+  },
   {
     id: "best-erectile-dysfunction-treatments-ranked-natural-to-medical",
     slug: "best-erectile-dysfunction-treatments-ranked-natural-to-medical",

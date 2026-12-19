@@ -44,6 +44,7 @@ import ArticleEdPills from '../components/articles/ArticleEdPills';
 import ArticleEdIcd10 from '../components/articles/ArticleEdIcd10';
 import ArticleWeedEd from '../components/articles/ArticleWeedEd';
 import ArticleEdTreatmentsRanked from '../components/articles/ArticleEdTreatmentsRanked';
+import ArticleOtcPracticalGuide from '../components/articles/ArticleOtcPracticalGuide';
 import FeaturedBookPromo from '../components/FeaturedBookPromo';
 
 export default function BlogPostPage() {
@@ -448,7 +449,9 @@ export default function BlogPostPage() {
           <article className="lg:col-span-8 space-y-12">
             
             {/* Conditional Rendering of Specific Full Article */}
-            {post.id === 'best-erectile-dysfunction-treatments-ranked-natural-to-medical' ? (
+            {post.id === 'what-helps-with-erectile-dysfunction-over-the-counter-practical-guide' ? (
+              <ArticleOtcPracticalGuide post={post} />
+            ) : post.id === 'best-erectile-dysfunction-treatments-ranked-natural-to-medical' ? (
               <ArticleEdTreatmentsRanked post={post} />
             ) : post.id === 'does-smoking-weed-cause-erectile-dysfunction-science-weed-dick' ? (
               <ArticleWeedEd post={post} />
