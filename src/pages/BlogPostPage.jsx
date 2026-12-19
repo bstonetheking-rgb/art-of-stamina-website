@@ -45,6 +45,7 @@ import ArticleEdIcd10 from '../components/articles/ArticleEdIcd10';
 import ArticleWeedEd from '../components/articles/ArticleWeedEd';
 import ArticleEdTreatmentsRanked from '../components/articles/ArticleEdTreatmentsRanked';
 import ArticleOtcPracticalGuide from '../components/articles/ArticleOtcPracticalGuide';
+import ArticleEdHomeTestGuide from '../components/articles/ArticleEdHomeTestGuide';
 import FeaturedBookPromo from '../components/FeaturedBookPromo';
 
 export default function BlogPostPage() {
@@ -449,7 +450,9 @@ export default function BlogPostPage() {
           <article className="lg:col-span-8 space-y-12">
             
             {/* Conditional Rendering of Specific Full Article */}
-            {post.id === 'what-helps-with-erectile-dysfunction-over-the-counter-practical-guide' ? (
+            {post.id === 'how-to-test-for-erectile-dysfunction-at-home-step-by-step-guide' ? (
+              <ArticleEdHomeTestGuide post={post} />
+            ) : post.id === 'what-helps-with-erectile-dysfunction-over-the-counter-practical-guide' ? (
               <ArticleOtcPracticalGuide post={post} />
             ) : post.id === 'best-erectile-dysfunction-treatments-ranked-natural-to-medical' ? (
               <ArticleEdTreatmentsRanked post={post} />

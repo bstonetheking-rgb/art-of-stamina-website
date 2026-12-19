@@ -141,7 +141,51 @@ import otcDevicesVsSpraysImg from '../assets/images/otc_devices_vs_sprays_179768
 import otcCirculationFoodsImg from '../assets/images/otc_circulation_foods_1797680846101.jpg';
 import otcSafetyHabitsImg from '../assets/images/otc_safety_habits_1797680846012.jpg';
 
+// Asset paths for Step-by-Step Guide to Testing for ED at Home article
+import edHomeTestHeroImg from '../assets/images/ed_home_test_hero_1797682882913.jpg';
+import edHomeNptSleepImg from '../assets/images/ed_home_npt_sleep_1797682882877.jpg';
+import edHomeHormonePanelImg from '../assets/images/ed_home_hormone_panel_1797682883125.jpg';
+import edHomeDiaryDoctorImg from '../assets/images/ed_home_diary_doctor_1797682882143.jpg';
+
 export const BLOG_POSTS = [
+  {
+    id: "how-to-test-for-erectile-dysfunction-at-home-step-by-step-guide",
+    slug: "how-to-test-for-erectile-dysfunction-at-home-step-by-step-guide",
+    title: "How Can I Test for Erectile Dysfunction at Home? A Step-by-Step Guide to Understanding Your Erectile Health",
+    fullTitle: "How Can I Test for Erectile Dysfunction at Home? A Step-by-Step Guide to Understanding Your Erectile Health",
+    subtitle: "Learn what nighttime erections, the stamp test, symptom patterns, pelvic floor signs, nerve red flags, and home testosterone kits can—and cannot—tell you about your erectile health.",
+    publishedDate: "December 2026",
+    readTime: "15 min read",
+    category: "Vascular & Clinical Health",
+    targetKeywords: "how can I test for erectile dysfunction at home, home test for ED, erectile dysfunction self test, stamp test for ED, test for ED at home, how to check for erectile dysfunction, nocturnal penile tumescence home test, check for ED yourself",
+    author: {
+      name: "Art of Stamina Clinical Health Lab",
+      role: "Integrative Urology & Men's Health",
+      avatar: "SELF"
+    },
+    heroImage: edHomeTestHeroImg,
+    heroImageAlt: "Closed dark leather journal, brushed brass fountain pen, minimalist brass bedside alarm clock, and glass of water on dark charcoal slate in soft morning light",
+    images: {
+      hero: edHomeTestHeroImg,
+      nptSleep: edHomeNptSleepImg,
+      hormonePanel: edHomeHormonePanelImg,
+      diaryDoctor: edHomeDiaryDoctorImg,
+    },
+    toc: [
+      { id: "ht-intro", title: "Introduction: Without Embarrassment" },
+      { id: "ht-ch1", title: "1. What to Look For When Checking" },
+      { id: "ht-ch2", title: "2. Nighttime Erections & Stamp Test" },
+      { id: "ht-ch3", title: "3. Understanding Erection Patterns" },
+      { id: "ht-ch4", title: "4. Physical vs. Psychological Factors" },
+      { id: "ht-ch5", title: "5. Pelvic Floor Health & Symptoms" },
+      { id: "ht-ch6", title: "6. Can You Test Nerve Function?" },
+      { id: "ht-ch7", title: "7. At-Home Testosterone Tests" },
+      { id: "ht-ch8", title: "8. Recording Symptoms Before a Visit" },
+      { id: "ht-ch9", title: "9. When Home Tests Are Not Enough" },
+      { id: "ht-faq", title: "10. Frequently Asked Questions" },
+      { id: "ht-conclusion", title: "Conclusion & Next Steps" },
+    ],
+  },
   {
     id: "what-helps-with-erectile-dysfunction-over-the-counter-practical-guide",
     slug: "what-helps-with-erectile-dysfunction-over-the-counter-practical-guide",

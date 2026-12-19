@@ -926,6 +926,29 @@ export default function ArticleEdTests({ post }) {
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
+
+        {/* INTERLINK: HOME ED TEST STEP-BY-STEP GUIDE */}
+        <div className="my-4 p-4 rounded-xl bg-[#141624] border border-[#c5a059]/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="text-xs text-[#dfc58b] font-semibold flex items-center gap-1.5">
+              <ClipboardCheck className="w-3.5 h-3.5 text-[#c5a059]" />
+              <span>Calm At-Home Observation</span>
+            </div>
+            <div className="text-sm font-serif font-bold text-[#fbf9f4]">
+              How Can I Test for Erectile Dysfunction at Home? A Step-by-Step Guide
+            </div>
+            <div className="text-xs text-[#8e909a]">
+              Includes a printable symptom tracking checklist, stamp test limits, pelvic floor &amp; nerve red flags, and home hormone test caveats.
+            </div>
+          </div>
+          <Link
+            to="/blog/how-to-test-for-erectile-dysfunction-at-home-step-by-step-guide"
+            className="flex-shrink-0 inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-[#c5a059]/20 hover:bg-[#c5a059] text-[#dfc58b] hover:text-black text-xs font-bold transition-all no-underline whitespace-nowrap"
+          >
+            <span>Read Home Test Guide</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
       </section>
 
       {/* CHAPTER 8: FAQ */}
